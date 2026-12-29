@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《居家本草》每日日历 · 2027年1月</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600&family=Google+Sans+Flex:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+ color-scheme: light;
+ --paper-bg: #f1ece2;
+ --card-bg: #fbf8f2;
+ --ink: #2a2520;
+ --ink-soft: #5f5347;
+ --ink-muted: #7a6b5c;
+ --rule: rgba(96, 72, 48, 0.18);
+ --accent-brown: #6f4e37;
+ --ff-serif: "Noto Serif SC", "Songti SC", "STSong", "PingFang SC", Georgia, serif;
+ --ff-sans: "Google Sans Flex", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: clip; }
+figure { margin: 0; }
+body {
+ margin: 0;
+ background: var(--paper-bg);
+ color: var(--ink);
+ font-family: var(--ff-serif);
+ -webkit-font-smoothing: antialiased;
+ display: flex;
+ justify-content: center;
+}
+main.sheet-wrap {
+ width: 100%;
+ max-width: 414px;
+ min-height: 100svh;
+ padding: 18px 14px 20px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ gap: 10px;
+}
+article.cal-card {
+ width: 100%;
+ background: var(--card-bg);
+ border-radius: 22px;
+ padding: 22px 22px 20px;
+ display: flex;
+ flex-direction: column;
+ gap: 14px;
+}
+a {
+ color: var(--accent-brown);
+ text-decoration-line: underline;
+ text-decoration-style: dotted;
+ text-decoration-color: rgba(111, 78, 55, 0.55);
+ text-decoration-thickness: 1px;
+ text-underline-offset: 3px;
+}
+.tnum { font-variant-numeric: tabular-nums; }
+.cal-head {
+ display: flex;
+ justify-content: space-between;
+ align-items: flex-end;
+ gap: 12px;
+ padding-bottom: 12px;
+ border-bottom: 1px solid var(--rule);
+}
+.head-left { display: flex; flex-direction: column; gap: 2px; }
+.brand-row {
+ display: flex;
+ align-items: center;
+ gap: 8px;
+ font-size: 13px;
+ line-height: 18px;
+ color: var(--ink-soft);
+ letter-spacing: 0.12em;
+}
+.day-num {
+ font-family: var(--ff-sans);
+ font-size: 52px;
+ line-height: 54px;
+ font-weight: 300;
+ letter-spacing: -0.02em;
+ color: var(--ink);
+ margin-top: 2px;
+}
+.head-right {
+ display: flex;
+ flex-direction: column;
+ align-items: flex-end;
+ text-align: right;
+ gap: 4px;
+}
+.weekday {
+ font-size: 15px;
+ line-height: 20px;
+ font-weight: 600;
+ letter-spacing: 0.04em;
+ color: var(--ink);
+}
+.sub-meta {
+ font-size: 13px;
+ line-height: 18px;
+ color: var(--ink-muted);
+}
+.moon-inline {
+ display: inline-flex;
+ align-items: center;
+ gap: 5px;
+ font-size: 13px;
+ line-height: 17px;
+ color: var(--ink-soft);
+ margin-top: 2px;
+}
+.moon-inline svg { flex-shrink: 0; }
+.illus-stage {
+ width: 100%;
+ min-height: 148px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ padding: 2px 0;
+}
+.illus-stage img {
+ display: block;
+ height: 158px;
+ width: auto;
+ max-width: 100%;
+ object-fit: contain;
+ mix-blend-mode: multiply;
+}
+.illus-fallback {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ gap: 8px;
+ color: var(--ink-muted);
+ padding: 26px 16px;
+ width: 100%;
+ text-align: center;
+ background: rgba(111, 78, 55, 0.03);
+ border-radius: 14px;
+}
+.illus-fallback svg { opacity: 0.45; }
+.illus-fallback span { font-size: 13px; letter-spacing: 0.06em; }
+.entry-body {
+ display: flex;
+ flex-direction: column;
+ gap: 11px;
+}
+h1.entry-title {
+ margin: 0;
+ font-size: 24px;
+ line-height: 30px;
+ font-weight: 600;
+ letter-spacing: 0.04em;
+ color: var(--ink);
+}
+.prop-line {
+ margin: 0;
+ font-size: 14px;
+ line-height: 22px;
+ color: var(--accent-brown);
+ padding: 8px 12px;
+ border-left: 2px solid var(--accent-brown);
+ background: rgba(111, 78, 55, 0.05);
+ border-radius: 0 8px 8px 0;
+}
+p.body-para {
+ margin: 0;
+ font-size: 14.5px;
+ line-height: 24px;
+ color: var(--ink);
+ text-align: justify;
+}
+p.body-para strong { font-weight: 600; color: var(--ink); }
+.refs-box {
+ padding-top: 12px;
+ border-top: 1px solid var(--rule);
+ display: flex;
+ flex-direction: column;
+ gap: 6px;
+}
+h2.refs-title {
+ margin: 0;
+ font-size: 13px;
+ line-height: 18px;
+ font-weight: 600;
+ letter-spacing: 0.08em;
+ color: var(--ink-soft);
+}
+p.ref-item {
+ margin: 0;
+ font-size: 13px;
+ line-height: 19px;
+ color: var(--ink-muted);
+ overflow-wrap: anywhere;
+}
+nav.day-nav {
+ width: 100%;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ font-size: 13px;
+ color: var(--ink-soft);
+ padding: 0 8px;
+}
+nav.day-nav a {
+ text-decoration: none;
+ color: var(--ink-soft);
+ padding: 4px 8px;
+ border-radius: 8px;
+}
+nav.day-nav a:hover { background: rgba(96, 72, 48, 0.08); }
+nav.day-nav .disabled { opacity: 0.35; pointer-events: none; padding: 4px 8px; }
+</style>
+</head>
+<body>
+<main class="sheet-wrap">
+  <article class="cal-card" id="cal-card" aria-live="polite">
+    <header class="cal-head">
+      <div class="head-left">
+        <div class="brand-row">
+          <span>居家本草</span>
+          <span class="tnum" id="ym-label">2027年1月</span>
+        </div>
+        <div class="day-num" id="day-num">--</div>
+      </div>
+      <div class="head-right">
+        <div class="weekday" id="weekday-label">载入中…</div>
+        <div class="sub-meta" id="sub-meta"></div>
+        <div class="moon-inline tnum" id="moon-inline"></div>
+      </div>
+    </header>
+
+    <figure class="illus-stage" id="illus-stage"></figure>
+
+    <section class="entry-body">
+      <h1 class="entry-title" id="entry-title"></h1>
+      <p class="prop-line" id="prop-line"></p>
+      <p class="body-para" id="body-para"></p>
+      <p class="body-para" id="usage-para"></p>
+    </section>
+
+    <footer class="refs-box" id="refs-box">
+      <h2 class="refs-title">参考文献</h2>
+      <div id="refs-list"></div>
+    </footer>
+  </article>
+
+  <nav class="day-nav" aria-label="日历翻页">
+    <a id="prev-link" href="#">← 上一日</a>
+    <span class="tnum" id="nav-date"></span>
+    <a id="next-link" href="#">下一日 →</a>
+  </nav>
+</main>
+
+<script>
+(function () {
+  function localDateISO() {
+    var d = new Date();
+    var y = d.getFullYear();
+    var m = String(d.getMonth() + 1).padStart(2, '0');
+    var day = String(d.getDate()).padStart(2, '0');
+    return y + '-' + m + '-' + day;
+  }
+
+  function moonSVG(trend, illum) {
+    if (illum <= 3) {
+      return '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" opacity="0.22"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
+    }
+    if (illum >= 97) {
+      return '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" stroke="currentColor" stroke-width="1.2"/></svg>';
+    }
+    if (trend === '渐盈') {
+      return '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3a9 9 0 0 1 0 18a4.2 9 0 0 1 0-18z" fill="currentColor"/></svg>';
+    }
+    return '<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3a9 9 0 0 0 0 18a4.2 9 0 0 0 0-18z" fill="currentColor"/></svg>';
+  }
+
+  function renderDay(days, idx) {
+    var item = days[idx];
+    var dd = item.date.slice(8, 10);
+    document.title = '《居家本草》' + item.date + ' · ' + item.title;
+    document.getElementById('ym-label').textContent = '2027年1月';
+    document.getElementById('day-num').textContent = dd;
+
+    var wk = item.weekday.replace('周', '星期');
+    if (item.festival) {
+      wk += ' · ' + item.festival;
+    } else if (item.jieqi && (item.jieqi === '小寒' || item.jieqi === '大寒')) {
+      wk += ' · ' + item.jieqi;
+    }
+    document.getElementById('weekday-label').textContent = wk;
+    document.getElementById('sub-meta').textContent = item.volume + ' · ' + item.lunar_hint.split(' · ').slice(-1)[0];
+
+    var moonLabel = item.moon_phase.indexOf('（') !== -1 || item.moon_phase === '上弦月' || item.moon_phase === '下弦月'
+      ? item.moon_phase : (item.moon_trend + '月');
+    document.getElementById('moon-inline').innerHTML = moonSVG(item.moon_trend, item.moon_illum) + '<span>' + moonLabel + '</span>';
+
+    var stage = document.getElementById('illus-stage');
+    stage.innerHTML = '';
+    function showEmblem() {
+      stage.innerHTML = '<div class="illus-fallback" aria-label="插图筹备中">' +
+        '<svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">' +
+        '<circle cx="18" cy="18" r="15" stroke="currentColor" stroke-width="1"/>' +
+        '<path d="M18 9c4 4 4 14 0 18-4-4-4-14 0-18z" stroke="currentColor" stroke-width="1"/>' +
+        '<path d="M9 18c4-4 14-4 18 0-4 4-14 4-18 0z" stroke="currentColor" stroke-width="1"/>' +
+        '</svg><span>' + item.title + ' · 插图待置入</span></div>';
+    }
+    var triedPng = false;
+    var img = document.createElement('img');
+    img.src = item.image_path;
+    img.alt = item.title + '彩铅插图';
+    img.onerror = function () {
+      if (!triedPng && item.image_path.endsWith('.jpg')) {
+        triedPng = true;
+        img.src = item.image_path.replace(/\.jpg$/, '.png');
+      } else {
+        img.remove();
+        showEmblem();
+      }
+    };
+    stage.appendChild(img);
+
+    document.getElementById('entry-title').textContent = item.title;
+    document.getElementById('prop-line').textContent = item.nature_flavor_meridian_text;
+    document.getElementById('body-para').textContent = item.body_text;
+
+    var usageEl = document.getElementById('usage-para');
+    if (item.usage_note) {
+      usageEl.innerHTML = '<strong>食用与选择。</strong>' + item.usage_note;
+      usageEl.style.display = '';
+    } else {
+      usageEl.style.display = 'none';
+    }
+
+    var refsList = document.getElementById('refs-list');
+    refsList.innerHTML = '';
+    (item.references || []).forEach(function (ref) {
+      var p = document.createElement('p');
+      p.className = 'ref-item';
+      p.textContent = ref.text + ' ';
+      if (ref.url) {
+        var a = document.createElement('a');
+        a.href = ref.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.textContent = ref.url.indexOf('doi.org/') !== -1 ? ref.url.split('doi.org/')[1] : '链接';
+        p.appendChild(a);
+      }
+      refsList.appendChild(p);
+    });
+    document.getElementById('refs-box').style.display = (item.references && item.references.length) ? '' : 'none';
+
+    document.getElementById('nav-date').textContent = item.date;
+    var prev = document.getElementById('prev-link');
+    var next = document.getElementById('next-link');
+    if (idx > 0) {
+      prev.href = '?date=' + days[idx - 1].date;
+      prev.className = '';
+    } else {
+      prev.removeAttribute('href');
+      prev.className = 'disabled';
+    }
+    if (idx < days.length - 1) {
+      next.href = '?date=' + days[idx + 1].date;
+      next.className = '';
+    } else {
+      next.removeAttribute('href');
+      next.className = 'disabled';
+    }
+  }
+
+  fetch('./data/2027-01.json')
+    .then(function (r) { return r.json(); })
+    .then(function (data) {
+      var days = data.days || [];
+      if (!days.length) return;
+      var params = new URLSearchParams(window.location.search);
+      var req = params.get('date') || localDateISO();
+      var idx = days.findIndex(function (d) { return d.date === req; });
+      if (idx === -1) idx = 0;
+      renderDay(days, idx);
+    })
+    .catch(function (err) {
+      document.getElementById('weekday-label').textContent = '数据载入失败';
+      document.getElementById('body-para').textContent = String(err);
+    });
+})();
+</script>
+</body>
+</html>
