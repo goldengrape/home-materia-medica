@@ -1,373 +1,105 @@
 # Research Dossier — 方便面
 
-> entry_id: instant-noodles  
-> research_depth: R2  
-> status: research_ready  
-> evidence_cutoff: 2026-09-23  
-> last_updated: 2026-09-23
+> entry_id: instant-noodles
+> entry_type: processed_food
+> research_depth: R2
+> status: research_ready_R2
+> evidence_cutoff: 2026-09-24
+> shared_parent: noodle-ready-meal-base
 
-## 1. 条目身份
+## 1. 身份与边界
 
-### 1.1 工作定义
+**本条定义：** 本条指以面饼为主、需热水或煮制复原的包装方便面，包括袋装产品；杯装产品作为包装形式另立。面饼、调料包和实际汤汁摄入均计入产品暴露。
 
-本条研究：
+**主要变量：** 面粉、是否油炸、面饼重量、调料包、汤汁饮用量、额外配料和食用频率。
 
-> **预先熟化、脱水、配有调味料，食用前以热水复水或短时煮制的即食面制品。**
+品牌、地区、加工、容量及配方会改变实际暴露；本底稿只讨论该目录类别的合理边界。邻近饮料或单一原料的研究不会自动视作本成品证据。
 
-核心变量：
+## 2. 核心问题与检索记录
 
-- fried vs non-fried noodle cake；
-- noodle cake 本身的钠和脂肪；
-- seasoning powder / oil / sauce；
-- 是否使用全部调味包；
-- 是否喝完汤；
-- 杯面 vs 袋面；
-- 份量；
-- 是否加入蛋、肉、蔬菜等配餐。
+**核心问题：** 产品身份与组成、直接人体结局、共享证据的可迁移距离，以及主要安全边界。
 
-### 1.2 Identity Card
+**定向检索词：**
 
-- base: refined wheat/rice/starch noodle product depending brand
-- processing: steaming/pre-cooking + frying or hot-air drying
-- composite components: noodle cake + seasoning powder/oil/sauce
-- processing_or_customization_variables: fried/non-fried; full/partial seasoning; soup consumed/discarded; toppings
-- identity confidence: high
+- Farrand 2017 765 instant noodle products 10 countries sodium study exact China mean and range.
+- Park 2011 Korean KNHANES 6440 instant noodle consumers nutrient intake study.
+- Human randomized long-term trials of regular instant noodle products and health outcomes; ClinicalTrials.gov registry NCT02625350 status.
 
-### 1.3 为什么不能把“方便面”简化成“精制碳水”
+**本轮检索记录：**
 
-同一条目同时包含：
+- 查核10国包装市场分析的样本数、钠的单位和中国样本范围。
+- 查阅韩国6440人调查，仅作为人群摄入关联并明确不能推断因果。
+- 核对方便面GI注册研究NCT02625350；登记状态未知，未见可用结果，未将其写成已完成临床结论。
 
-- 淀粉基质与加工；
-- 油炸吸油；
-- 钠；
-- 调味脂肪；
-- 一餐中其他搭配。
+本条按照 R2 深度作定向探索；按目录和研究类型核对 PubMed/PMC、期刊页面、官方机构资料及产品/营养信息。未检得只表示本轮检索范围，不声明全球不存在研究。体外、市场成分调查、风险评估与人体试验分开记录。
 
-因此，单一 nutrient study 不能替代整个食品。
+## 3. 共享证据与直接性
 
-## 2. 核心问题
+共享背景：references/shared/noodle-ready-meal-base/research.md。
 
-1. 高频方便面摄入与代谢风险是否有直接人体证据？
-2. 这些关联能否解释为因果，还是主要受饮食模式和生活方式混杂？
-3. 一包方便面的钠、脂肪和能量到底有多大变异？
-4. 油炸/非油炸、使用多少调味包、喝不喝汤能否实质改变暴露？
-5. 方便面本身的餐后血糖反应如何？
-6. 高钠、高脂、辛辣或油炸能否支持“燥热、湿热、伤脾胃”等本草语言？
+共享母页只提供类别背景；具体产品需再按直接性分层：D0 为同一明确成品，D1 为近似配方/制法，D2 为共享基底或相邻饮品，D3 为单一成分或机制，D4 为推测性外推。证据级别另按项目凡例执行，不以 D 距离替代研究质量。
 
-## 3. Composition & Exposure
+## 4. 传统来源层级
 
-### IN-SRC-001｜香港 CFS 48 款 instant noodle label survey
+现代包装方便面是工业加工食品，不以小麦条目推断其复合产品效果。
 
-48 款袋面、杯面和拌面产品显示：
+## 5. 组成与暴露
 
-- whole product sodium 约 834–5800 mg/100 g，产品差异极大；
-- 13/48 若整包连汤食用，单份钠可超过当时采用的每日 2000 mg 限量；
-- 标示 non-fried 的产品通常 total fat / saturated fat 更低；
-- 调味粉、调味油和酱汁是重要暴露来源。
+方便面产品的能量、脂肪和钠随品牌及调味方案变化。整包钠含量取决于是否加入并喝完调料汤。
 
-官方建议包括：
+决定实际暴露的项目：面粉、是否油炸、面饼重量、调料包、汤汁饮用量、额外配料和食用频率。
 
-- 选择 lower sodium / lower fat 产品；
-- 选 non-fried；
-- 少用 seasoning；
-- soup noodles 少喝汤。
+## 6. 本条证据卡
 
-Source: https://www.cfs.gov.hk/english/programme/programme_nifl/programme_nifl_Joint_Feature_Articles_01_instant_noodles.html
+### 命题 A｜成品人体结局
 
-### IN-SRC-002｜Hong Kong CFS cup/bowl noodles update
+本轮未检得能代表所有方便面的长期随机临床试验。跨国市场分析整理10国765款产品，发现钠含量在国家和商品间差异大；中国样本均值为1944毫克/100克，范围397至3678毫克/100克。另有韩国6440名成人的调查显示，方便面消费者总体摄入的能量、脂肪和钠较高，但横断面数据不能证明由方便面造成。
 
-10 款预包装杯/碗面 nutrition labels：
+### 命题 B｜产品、加工或成分
 
-- mean sodium per portion ~1900 mg；
-- mean energy ~380 kcal。
+市场调查按包装数据库或商店抽样记录标签，不是统一实验室烹煮测试；韩国营养调查存在饮食、年龄等混杂因素。两者都不能代表某一品牌或说明疾病因果。
 
-这不是全球统一值，但能说明：
+### Evidence card 1 — source 1
 
-> 一份方便面的钠暴露可以接近日总摄入上限数量级。
+- **Design:** 跨国包装食品数据库及商店调查的横断面分析。
+- **Population:** 10个国家的765款方便面产品。
+- **Exposure:** 不同国家销售的袋装或其他形式方便面营养标签。
+- **Result:** 样本中钠含量跨品牌和国家有较大差异；中国样本均值1944毫克/100克，范围397至3678毫克/100克。
+- **Limits:** 标签数据库和市场样本，不是统一实验室营养测定；每100克值不能直接代表整包或实际摄入。
+- **Distance:** D0（市场中方便面产品的钠标签），但不代表单一品牌或食用方式。
+- **Reference:** Farrand C, Charlton K, Crino M, Santos JA, Rodríguez-Fernández R, Ní Mhurchú C, et al. ‘Know Your Noodles! Assessing Variations in Sodium Content of Instant Noodles across Countries.’ Nutrients. 2017;9(6):612. DOI: https://doi.org/10.3390/nu9060612.
 
-Source: https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_n_01_24_abstract.html
+### Evidence card 2 — source 2
 
-### WHO sodium benchmark
+- **Design:** 韩国国家营养调查数据的横断面比较。
+- **Population:** 6440名20岁以上成年人。
+- **Exposure:** 调查中方便面消费者与非消费者。
+- **Result:** 消费者组报告的能量、脂肪和钠摄入较高，若干营养素摄入较低。
+- **Limits:** 观察性调查，年龄和整体饮食等差异可能混杂，不能证明因果或长期临床效果。
+- **Distance:** D1（方便面消费模式），不是随机产品试验。
+- **Reference:** Park J, Lee JS, Jang YA, Chung HR, Kim J. ‘A comparison of food and nutrient intake between instant noodle consumers and non-instant noodle consumers in Korean adults.’ Nutrition Research and Practice. 2011;5(5):443–449. DOI: https://doi.org/10.4162/nrp.2011.5.5.443. PMID: 22125682; PMCID: PMC3221830.
 
-WHO 已建立包括加工食品多个类别的 global sodium benchmarks，用于推动 reformulation。其作用是产业/政策目标，不是“吃一次即有害”的阈值。
 
-Source: https://www.who.int/publications/i/item/9789240092013
+样品、产地、品牌、剂量、研究时间、比较组和终点不得超出原研究外推；体外或标签分析不升级为人群效应。若原文报告利益冲突或产品/菌株特异性，按限制项保留。
 
-## 4. 直接人体长期证据
+## 7. 安全与实用选择
 
-### IN-SRC-003｜Shin et al. 2014 KNHANES
+按标签查看每包钠、饱和脂肪和份量；调料包和汤汁会增加钠。对麸质、蛋、大豆或其他配料过敏者核对标签。
 
-- citation: Shin HJ, et al. J Nutr. 2014;144:1247-1255.
-- DOI: 10.3945/jn.113.188441
-- PMID: 24966409
-- design: nationally representative cross-sectional survey
-- n: 10,711 Korean adults age 19–64
-- exposure: instant noodle frequency by FFQ
-- key result: ≥2 times/week associated with higher prevalence of metabolic syndrome in women (OR 1.68, 95% CI 1.10–2.55), not men
-- adjustments: dietary patterns and multiple covariates
-- major limitation: cross-sectional; residual confounding; self-reported food frequency; sex-specific finding
-- D: D0 exposure
+以上为类别层面的阅读提示，不替代个体医疗建议；不把分类名、营销词或单一研究结果当成疗效承诺。
 
-### IN-SRC-004｜College student study 2017
+## 8. 本草映射候选
 
-- n: 3,397 Korean college students age 18–29
-- design: cross-sectional
-- high frequency: ≥3 times/week
-- observed: higher triglyceride, DBP and fasting glucose; hypertriglyceridemia OR ~2.64 overall vs ≤1/month
-- limitation: same fundamental causal weakness; frequent consumers may differ in total diet, schedule, sleep, stress, finances
-- DOI: 10.4162/nrp.2017.11.3.232
+本阶段不预写 Jev 分类、四气五味归经或 M 等级。味觉描述只用于食品感官，不能推成传统药性或临床效果。
 
-### IN-SRC-005｜KNHANES 2012–2016 noodle study
+## 9. 未知与停止规则
 
-- n: 10,505 Korean adults
-- design: cross-sectional
-- instant ramen Q4 vs Q1: metabolic syndrome OR ~1.33; abdominal obesity ~1.30; hypertriglyceridemia ~1.29; elevated BP ~1.23
-- authors explicitly state clinical trials/prospective studies are needed for causality
-- important: other noodle types also showed associations, weakening any claim that only instant processing is responsible
-- PMCID: PMC11937494
+仍未知：不同品牌的烹煮后营养、减少调料的实际效果和长期随机临床结局。
 
-### Evidence-base overlap
+**停止规则：** 当前达到 R2 定向检索范围；若出现新的同配方人体研究、代表性市场调查或重要安全资料，再按新证据重开。替代解释包括份量、配料、替代关系、饮食背景、研究人群、终点和随访时长。
 
-- level: high
-- note: 多篇 direct epidemiology 主要来自韩国 KNHANES 或相似韩国人群；人群、饮食文化和测量方法高度相关，不能当成多个完全独立世界样本。
+## 10. 核心参考资料
 
-## 5. 对长期因果关系的评价
-
-这些结果足以支持：
-
-> **频繁方便面摄入与某些较差 cardiometabolic markers 在韩国横断面人群中反复相关。**
-
-但不能支持：
-
-> **方便面本身导致 metabolic syndrome。**
-
-原因：
-
-- cross-sectional，时间顺序不清；
-- frequent consumers 的整体饮食质量、作息、社会经济、外食与压力可能不同；
-- total calories / sodium / meat-fast-food pattern 只能部分调整；
-- sex-specific result 不完全一致；
-- direct prospective / long-term intervention evidence 稀少。
-
-**E-C：association。**
-
-**E-0：因果疾病 claim。**
-
-## 6. “Mendelian randomization”为什么不能直接升级方便面
-
-2023 有研究对 **total noodle intake** 做 two-sample MR，并报告与 MetS 正向关系。
-
-但对本条目它存在两层距离：
-
-1. exposure 是 generic noodle intake，不是 instant noodles；
-2. genetic instruments 代表“倾向于吃面”的复杂行为，不能等同一次食品干预。
-
-因此对方便面至多属于 D2 的 causal-inference 背景，不能把方便面长期因果证据升级。
-
-这也是“高级统计方法 ≠ 自动高直接性”的第二个好例子。
-
-## 7. 短期人体试验
-
-### IN-SRC-006｜Convenience meal crossover pilot
-
-9 名健康大学生在 3 个不同日吃：
-
-- standard Korean meal；
-- kimbap + instant ramen；
-- sweet bread + flavored milk。
-
-kimbap + instant ramen 的 2 h postprandial glucose AUC 高于 standard meal。
-
-但它不能回答 instant ramen 单独作用，因为：
-
-- ramen 与 kimbap 共同组成测试餐；
-- macro composition 不同；
-- 没有 isolating instant noodle effect。
-
-**D1/D2 for instant-noodle-specific effect；E-D/C。**
-
-PMID: 28770184. DOI 10.7762/cnr.2017.6.3.215.
-
-### IN-SRC-007｜Direct GI testing
-
-韩国 2018 GI study 对多种 foods 包括 ramyeon 进行 standardized 50 g available carbohydrate tests。
-
-结果：
-
-- noodles/pasta 多为 low-to-medium GI；
-- ramyeon GI 并非特别极端；
-- 但 standard serving 的 glycemic load 可很高。
-
-这非常重要，因为它反驳一个简单推理：
-
-> “方便面一定是极高 GI，所以才危险。”
-
-更准确的是：
-
-> 实际份量、总 carbohydrate load 和整餐搭配，比单看 GI 更重要。
-
-## 8. 油炸 / 非油炸：加工变量
-
-官方产品调查显示 non-fried instant noodles 通常 total/saturated fat 更低。
-
-食品工程研究进一步说明：
-
-- frying medium；
-- emulsifier；
-- drying method；
-
-都会改变 noodle cake 的 oil uptake。
-
-这些属于 Composition / processing evidence，而不是人体疾病效应。
-
-因此：
-
-> “油炸方便面”和“非油炸方便面”是否需要拆子条，可以先由 Composition difference 决定，而不用等到有长期临床 trial。
-
-## 9. 调味包与汤：非常强的现代炮制变量
-
-方便面的钠并非不可改变的固定属性。
-
-实际食用时：
-
-- seasoning 全加 vs 半加；
-- soup 全喝 vs 少喝/不喝；
-
-可明显改变 intake。
-
-因此正文不能只写：
-
-> 方便面钠高。
-
-更有本草方法意味的写法应关注：
-
-> **同一包面，调味包与汤汁的处理会显著改变最终入口之量。**
-
-这正符合项目“剂量、配伍、炮制、食用法共同决定食效”的核心。
-
-## 10. 安全与宜慎
-
-### Sodium
-
-这是最直接、稳定、可改变的风险变量之一。
-
-对需要限制 sodium 的读者，只讨论一般原则，不提供个体治疗建议。
-
-### Energy / fat
-
-fried products 常较高 fat；但品牌和 drying method 差异明显，不能一概而论。
-
-### Nutritional completeness
-
-方便面若长期作为单一主餐，常见问题是：
-
-- protein / vegetable / fiber / micronutrient context 不完整；
-- 但实际营养质量高度取决于添加蛋、肉、菜及汤料。
-
-不能把“包装本身营养不均衡”写成“吃一次伤身体”。
-
-## 11. 传统本草与中医映射
-
-方便面没有传统直接母条。
-
-其基础组成如麦面、盐、油、辛辣调味各有传统背景，但对现代复合食品最多是 D4 母成分类比。
-
-### 候选 A｜“燥热”
-
-现代体验可能来自：
-
-- 油炸；
-- 辣味调料；
-- 高盐后的口渴；
-- 热汤温度。
-
-但：
-
-- non-fried product 未必一样；
-- 不辣 product 未必一样；
-- 口渴可由 sodium/osmolality 解释；
-- 热汤是 serving temperature。
-
-因此不能建立统一“方便面性燥热”。
-
-**M-IV / M-0，依具体产品。**
-
-### 候选 B｜“湿热 / 生湿”
-
-高脂、高能量、油腻感可能触发现代中医类比，但没有直接中医证候研究。
-
-**M-IV。**
-
-### 候选 C｜“伤脾胃”
-
-这是尤其容易滥用的说法。
-
-当前 direct evidence 只有：
-
-- 组成；
-- 短期餐后反应；
-- 横断面 cardiometabolic associations。
-
-没有证据能把它概括为“伤脾胃”。
-
-**M-0。**
-
-### 归经
-
-没有可靠直接依据。
-
-**M-0，暂不归经。**
-
-## 12. 现代效应证据地图
-
-| Claim | D | E/M | 结论 |
-|---|---:|---|---|
-| 方便面常可提供较高钠 | D0 composition | strong composition | 产品差异很大，但直接可测 |
-| fried vs non-fried fat 暴露不同 | D0 composition | strong composition | 加工确实改变食品 |
-| 高频摄入与 MetS / TG / BP 等相关 | D0 observational | E-C association | 韩国横断面反复出现 |
-| 方便面导致 MetS | direct causal evidence lacking | E-0 | 不应写因果 |
-| ramen-containing convenience meal postprandial glucose 更高 | D1/D2 | E-C/D | 不能分离 ramen effect |
-| ramyeon 本身一定极高 GI | D0 GI test | 不支持 | GI可中等，但 GL/份量重要 |
-| 方便面燥热 | analogy | M-IV/M-0 | 产品依赖，不可统一 |
-| 方便面伤脾胃 | no direct bridge | M-0 | 不支持 |
-| 归经 | none | M-0 | 暂不归经 |
-
-## 13. Claim Ledger
-
-| ID | 正文候选命题 | 允许措辞 | E/M | D |
-|---|---|---|---|---|
-| instant-noodles-CLM-001 | 一份方便面的钠可能很高 | 直接产品调查显示部分产品一份接近日建议上限，品牌差异很大 | composition | D0 |
-| instant-noodles-CLM-002 | 少调味/少喝汤可降低 sodium exposure | 直接食品结构与官方调查支持 | composition | D0 |
-| instant-noodles-CLM-003 | 非油炸通常脂肪更低 | 产品调查支持，但不能自动变成长期健康效果 | composition | D0 |
-| instant-noodles-CLM-004 | 高频方便面与代谢风险相关 | 韩国多个横断面研究有重复关联 | E-C association | D0 |
-| instant-noodles-CLM-005 | 方便面导致代谢综合征 | 时间顺序与残余混杂不足 | E-0 | — |
-| instant-noodles-CLM-006 | 方便面一定高 GI | 不成立；GI可中等，GL/份量更关键 | direct test | D0 |
-| instant-noodles-CLM-007 | 方便面燥热/生湿 | 只能按具体油炸、辣味、份量作 M-IV 类比 | M-IV | — |
-| instant-noodles-CLM-008 | 方便面伤脾胃/归经 | 无直接证据 | M-0 | — |
-
-## 14. 停止判断
-
-- stopping_status: saturated_for_R2_available_evidence
-- evidence_cutoff: 2026-09-23
-- stopping_reason: 已覆盖直接产品组成、加工变量、调味/汤汁、多个 instant-noodle-specific 横断面研究、短期 meal/GI 试验与 generic-noodle causal inference 的距离问题。未找到能明显提升长期疾病因果判断的 direct prospective/RCT evidence；继续追 nutrient/UPF literature 会转为 D2/D3，不再改变本条结论。
-
-### 触发重开
-
-- direct prospective instant noodle cohort；
-- randomized longer-term instant noodle substitution trial；
-- sodium reformulation / non-fried 产品的 direct human comparison；
-- 目录决定拆 fried / non-fried 或 cup / bag 子条。
-
-## 15. 参考资料
-
-1. Hong Kong Centre for Food Safety. Instant Noodles. https://www.cfs.gov.hk/english/programme/programme_nifl/programme_nifl_Joint_Feature_Articles_01_instant_noodles.html
-2. Hong Kong Centre for Food Safety. Sodium and Energy Contents of Asian-style Noodles-in-soup Dishes. https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_n_01_24_abstract.html
-3. WHO. Global sodium benchmarks for different food categories, 2nd ed. 2024. https://www.who.int/publications/i/item/9789240092013
-4. Shin HJ, et al. Instant Noodle Intake and Dietary Patterns Are Associated with Distinct Cardiometabolic Risk Factors in Korea. J Nutr. 2014;144:1247-1255. PMID 24966409. DOI 10.3945/jn.113.188441.
-5. Huh IS, et al. Instant noodle consumption is associated with cardiometabolic risk factors among college students in Seoul. Nutr Res Pract. 2017;11:232-239. DOI 10.4162/nrp.2017.11.3.232.
-6. The association between noodle consumption and metabolic syndrome in Korean adults. PMCID PMC11937494.
-7. Jang E, et al. Short-Term Effect of Convenience Meal Intake on Glycemic Response and Satiety among Healthy College Students in South Korea. Clin Nutr Res. 2017;6:215-220. PMID 28770184. DOI 10.7762/cnr.2017.6.3.215.
-8. Glycaemic indices and glycaemic loads of common Korean carbohydrate-rich foods. Br J Nutr. 2019.
-9. Park S, Liu M. A Positive Causal Relationship between Noodle Intake and Metabolic Syndrome: A Two-Sample Mendelian Randomization Study. Nutrients. 2023;15:2091. DOI 10.3390/nu15092091. Note: generic noodle, not instant-noodle-specific.
-
-> 方便面的 Pilot 结论不是“加工食品一定有害”，而是：它最清楚地说明同一个商品的最终暴露，取决于制造法、调味包、汤汁、份量和搭配；长期疾病研究则远没有组成数据那么确定。
+1. Farrand C, Charlton K, Crino M, Santos JA, Rodríguez-Fernández R, Ní Mhurchú C, et al. ‘Know Your Noodles! Assessing Variations in Sodium Content of Instant Noodles across Countries.’ Nutrients. 2017;9(6):612. DOI: https://doi.org/10.3390/nu9060612.
+2. Park J, Lee JS, Jang YA, Chung HR, Kim J. ‘A comparison of food and nutrient intake between instant noodle consumers and non-instant noodle consumers in Korean adults.’ Nutrition Research and Practice. 2011;5(5):443–449. DOI: https://doi.org/10.4162/nrp.2011.5.5.443. PMID: 22125682; PMCID: PMC3221830.
+3. U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. https://fdc.nal.usda.gov/
