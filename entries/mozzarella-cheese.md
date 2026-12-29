@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是咸 0.22、甘 0.11；感官类推标为（甘 M-IV、咸 M-IV）。最高归经 Noul 为脾 0.06，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**咸、微甘**，归经**无显著归经**（方向/提示：无）。未熟成拉伸奶酪，无临床试验，五脏≤0.06纯属底噪。
+
 现代马苏里拉奶酪无可一一对应的传统本草条目；传统牛乳/酪材料不用于推定其健康效果或药性。
 
 研究底稿：[research.md](../references/entries/mozzarella-cheese/research.md) · 冻结摘要：[summary.md](../references/entries/mozzarella-cheese/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/mozzarella-cheese/mapping.md)。

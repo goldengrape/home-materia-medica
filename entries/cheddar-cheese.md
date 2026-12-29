@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.97；Choice confidence 0.96），该项 M：M-0。五味原生分数靠前的是咸 0.29、甘 0.14；感官类推标为（咸 M-IV、酸 M-IV）。最高归经 Noul 为脾 0.09，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**咸、甘**，归经**无显著归经**（方向/提示：中焦负荷）。熟成高脂高钠奶酪，164人试验仅示乳脂基质差异；五脏≤0.09，不应判心/脾阳+。
+
 现代切达的熟成和加工形态不同于传统“乳/酪”概念，未用古代记载推断其现代健康结局。
 
 研究底稿：[research.md](../references/entries/cheddar-cheese/research.md) · 冻结摘要：[summary.md](../references/entries/cheddar-cheese/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/cheddar-cheese/mapping.md)。

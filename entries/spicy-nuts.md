@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.91；Choice confidence 0.88），该项 M：M-0。五味原生分数靠前的是辛 0.43、咸 0.17；感官类推标为（辛 M-IV）。最高归经 Noul 为脾 0.08，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：四气/关键词异常）：四气**温**，五味**辛、咸**，归经**无显著归经**（方向/提示：温中负荷）。辣椒与香辛料调味坚果，Jev竟判四气为平(0.91)，忽视辛温刺激；五脏≤0.08无特异性归经。
+
 现代辣味坚果为复合加工零食，本轮未找到能可靠对应整类成品的古籍本草条目；不由辣椒或其他香辛料的传统记载推断整包零食属性。
 
 研究底稿：[research.md](../references/entries/spicy-nuts/research.md) · 冻结摘要：[summary.md](../references/entries/spicy-nuts/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/spicy-nuts/mapping.md)。

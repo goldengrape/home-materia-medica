@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.60；Choice confidence 0.50），该项 M：M-0。五味原生分数相对靠前的是苦 0.55、甘 0.29；有感官依据的味只作 M-IV 类推（苦 M-IV、甘 M-IV）。最高归经 Noul 为肺 0.10，仍低于项目读者层展示线；所有方向 Choice 和概率保留在 mapping.md 与原始 JSON，五脏归经及方向 M-0。这些模型分数不是真实世界概率，也不能由高分推成临床效应。 传统茶母本的记载只作历史来源；复合配方与现代加工的边界见研究底稿。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：关键词误吸）：四气**平**，五味**甘、微苦**，归经**无显著归经**（方向/提示：无）。焙火茶咖啡因极低（实验配方日两份仅4.8mg），无独立功效试验；Jev仍机械判肺0.10(阳-)。
+
 研究底稿：[research.md](../references/entries/hojicha-latte/research.md) · 冻结摘要：[summary.md](../references/entries/hojicha-latte/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/hojicha-latte/mapping.md)。
 
 **参考文献**

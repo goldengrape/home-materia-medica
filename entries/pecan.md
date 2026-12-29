@@ -8,6 +8,8 @@ McKay 等研究为 D0（碧根果饮食直接干预），但为26人的4周小�
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.98），该项 M：M-0。五味原生分数靠前的是甘 0.21、咸 0.09；感官类推标为（甘 M-IV）。最高归经 Noul 为心 0.11，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：方向偏差）：四气**平**，五味**甘**，归经**心**（方向/提示：阴+(护脉)）。山核桃属种仁，RCT聚焦血脂与心代谢指标；Jev判心0.11但方向标阳-（清心泻火），应为滋养调脂（阴+/平补）。
+
 现代商品碧根果与中国古籍中核桃、山核桃等名称和物种可能不同；本轮未建立可靠原典映射，不继承其他坚果的性味归经。
 
 研究底稿：[research.md](../references/entries/pecan/research.md) · 冻结摘要：[summary.md](../references/entries/pecan/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/pecan/mapping.md)。

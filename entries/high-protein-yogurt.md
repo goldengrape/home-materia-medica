@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.98；Choice confidence 0.98），该项 M：M-0。五味原生分数靠前的是甘 0.21、酸 0.18；感官类推标为（各味 M-0）。最高归经 Noul 为脾 0.13，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平**，五味**甘、酸**，归经**脾**（方向/提示：阳+(补益)）。蛋白强化发酵乳，偏补益肌力与饱腹；Jev判脾0.13(阳+)合理。
+
 现代高蛋白酸奶依赖过滤或蛋白强化，传统“酪”条目不能直接代表此产品，也没有传统来源对现代蛋白克数或其健康效果的记载。
 
 研究底稿：[research.md](../references/entries/high-protein-yogurt/research.md) · 冻结摘要：[summary.md](../references/entries/high-protein-yogurt/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/high-protein-yogurt/mapping.md)。

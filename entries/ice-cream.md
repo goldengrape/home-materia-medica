@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.85；Choice confidence 0.81），该项 M：M-0。五味原生分数靠前的是甘 0.36、咸 0.05；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.07，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平(冷食)**，五味**甘**，归经**无显著归经**（方向/提示：中焦负荷）。高糖乳脂冷食，物理冰冷不等于寒性但易伤中阳；Jev判脾0.07(阴-，化湿)逻辑不通。
+
 现代商品冰淇淋在不同地区与标准下有具体产品定义；本条不把冷食感受直接等同于传统本草寒热属性。
 
 研究底稿：[research.md](../references/entries/ice-cream/research.md) · 冻结摘要：[summary.md](../references/entries/ice-cream/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/ice-cream/mapping.md)。

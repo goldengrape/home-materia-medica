@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.43、酸 0.06；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.06，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：中焦负荷）。起酥甜点，无人体试验，五脏≤0.06属底噪。
+
 丹麦酥是现代层酥点心类别；本轮未发现可将各类现代配方对应至传统本草条目的直接资料。
 
 研究底稿：[research.md](../references/entries/danish-pastry/research.md) · 冻结摘要：[summary.md](../references/entries/danish-pastry/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/danish-pastry/mapping.md)。

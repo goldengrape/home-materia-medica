@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.40、酸 0.09；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.16，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：关键词误吸）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：无）。商业果冻无健康功效，Jev因“琼脂实验款延迟胃排空”误判为脾0.16(阴-，消积化湿)，成甘食部最高脾分。
+
 普通果冻、仙草冻和药材凝胶是不同食品/原料对象；本条不把食用胶体研究当作传统本草属性。
 
 研究底稿：[research.md](../references/entries/jelly/research.md) · 冻结摘要：[summary.md](../references/entries/jelly/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/jelly/mapping.md)。

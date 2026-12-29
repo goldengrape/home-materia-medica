@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.97；Choice confidence 0.96），该项 M：M-0。五味原生分数靠前的是甘 0.53、咸 0.08；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.07，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：中焦负荷）。高糖黄油煮制糖果，五脏≤0.07属底噪，不应判脾阳+。
+
 太妃糖是现代煮制糖果；不把糖、黄油或奶单项资料拼接成太妃糖的传统本草结论。
 
 研究底稿：[research.md](../references/entries/toffee/research.md) · 冻结摘要：[summary.md](../references/entries/toffee/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/toffee/mapping.md)。

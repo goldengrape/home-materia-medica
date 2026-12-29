@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.73；Choice confidence 0.66），该项 M：M-0。五味原生分数靠前的是辛 0.49、咸 0.32；感官类推标为（辛 M-IV、咸 M-IV）。最高归经 Noul 为脾 0.09，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：四气/方向错乱）：四气**温**，五味**辛、咸**，归经**脾**（方向/提示：阳+(温中)）。辣椒发酵调味酱，辛温开胃助阳；Jev竟判四气为平(0.73)、方向为脾阴-（燥湿清积），与辣椒温中属性明显冲突。
+
 发酵辣椒酱为依地区和工艺形成的现代复合调味品；不以传统辣椒、豆豉或酱类条目替代此成品的本草分类。
 
 研究底稿：[research.md](../references/entries/fermented-chili-sauce/research.md) · 冻结摘要：[summary.md](../references/entries/fermented-chili-sauce/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/fermented-chili-sauce/mapping.md)。

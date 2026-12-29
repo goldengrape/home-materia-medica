@@ -8,6 +8,8 @@ Salba-chia RCT 为 D0，77 名超重/肥胖且患 2 型糖尿病成人、限能�
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.19、酸 0.08；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.13，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：默认归脾）：四气**平**，五味**甘**，归经**肺**（方向/提示：阴+(润肠)）。高膳食纤维吸水成胶、富含ALA，77人T2D试验涉减重与饱腹，现代生理最贴近肺与大肠润通/代谢；Jev判脾0.13(阴-)偏颇。
+
 奇亚籽为美洲来源作物，本轮未确认可安全对应的传统中药本草母条；不借用其他鼠尾草属药材的性味或功效。
 
 研究底稿：[research.md](../references/entries/chia-seed/research.md) · 冻结摘要：[summary.md](../references/entries/chia-seed/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/chia-seed/mapping.md)。

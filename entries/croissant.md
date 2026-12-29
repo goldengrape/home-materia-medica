@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.98；Choice confidence 0.98），该项 M：M-0。五味原生分数靠前的是甘 0.20、酸 0.11；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.11，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：关键词误吸）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：中焦负荷）。常规黄油起酥面包，Jev因摘要中“高纤酸面团实验款改善空腹血糖”误判常规可颂为脾0.11(阳+，健脾)。
+
 可颂为现代层酥烘焙食品；没有将其现代配方直接对应古籍药食条目的可靠依据。
 
 研究底稿：[research.md](../references/entries/croissant/research.md) · 冻结摘要：[summary.md](../references/entries/croissant/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/croissant/mapping.md)。

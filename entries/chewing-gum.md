@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.37、辛 0.07；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.08，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：关键词误吸）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：无）。咀嚼不吞咽，仅促唾液分泌；Jev判脾0.08(阴-)缺乏脏腑依据。
+
 现代口香糖类别不等同于古代咀嚼树脂或中药树脂；古代有类似咀嚼材料的文化记录不能直接作为本条功效或归经证据。
 
 研究底稿：[research.md](../references/entries/chewing-gum/research.md) · 冻结摘要：[summary.md](../references/entries/chewing-gum/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/chewing-gum/mapping.md)。

@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.40、酸 0.19；感官类推标为（酸 M-IV、甘 M-IV）。最高归经 Noul 为脾 0.09，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**甘、酸**，归经**无显著归经**（方向/提示：中焦负荷）。高添加糖风味发酵乳，无相较原味酸奶的额外获益；不应判脾0.09(阳+)。
+
 本条为现代发酵乳加工类别；传统乳、酪记载不能用于推定加糖、加果料的现代风味酸奶性味或功效。
 
 研究底稿：[research.md](../references/entries/flavored-yogurt/research.md) · 冻结摘要：[summary.md](../references/entries/flavored-yogurt/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/flavored-yogurt/mapping.md)。

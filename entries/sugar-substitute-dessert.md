@@ -8,6 +8,8 @@ scFOS试验为 D0/D1（特定替糖和两种成品的急性人体反应），研
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.30、酸 0.04；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.11，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：关键词误吸）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：无）。代糖甜点仅降低单餐血糖峰值且可能致胃肠不耐受，Jev把胃肠耐受/降糖误判为脾0.11(阴-)。
+
 代糖甜点为现代加工食品类别；不把传统甘味食材或饴糖的记载直接转移到用不同甜味剂制成的成品。
 
 研究底稿：[research.md](../references/entries/sugar-substitute-dessert/research.md) · 冻结摘要：[summary.md](../references/entries/sugar-substitute-dessert/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/sugar-substitute-dessert/mapping.md)。

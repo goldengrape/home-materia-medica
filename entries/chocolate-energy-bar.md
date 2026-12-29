@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.41、苦 0.08；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.12，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：中焦负荷）。高糖谷物棒零食，摘要明确“能量”非功效；Jev判脾0.12(阳+，健脾)系字面“能量”误吸。
+
 本条是近现代复合棒状零食；未发现可将所有巧克力能量棒配方等同于某一古籍具体食品或药材条文的依据。
 
 研究底稿：[research.md](../references/entries/chocolate-energy-bar/research.md) · 冻结摘要：[summary.md](../references/entries/chocolate-energy-bar/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/chocolate-energy-bar/mapping.md)。

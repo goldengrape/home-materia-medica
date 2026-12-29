@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.98；Choice confidence 0.98），该项 M：M-0。五味原生分数靠前的是甘 0.82、苦 0.10；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.14，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：中焦负荷）。每100g含糖近50g的调味糖浆，无临床试验；Jev因高甜度给脾0.14(阴+，滋脾阴)属甘味机械映射。
+
 巧克力酱是含糖现代复合调味甜品，不对应古籍中的可可原料记载。
 
 研究底稿：[research.md](../references/entries/chocolate-sauce/research.md) · 冻结摘要：[summary.md](../references/entries/chocolate-sauce/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/chocolate-sauce/mapping.md)。

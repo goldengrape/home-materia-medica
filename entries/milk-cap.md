@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.15、咸 0.08；感官类推标为（各味 M-0）。最高归经 Noul 为脾 0.06，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**甘、咸**，归经**无显著归经**（方向/提示：中焦负荷）。饮品顶部奶油/奶酪泡沫层，配方不定，五脏≤0.06纯属底噪。
+
 未建立奶盖茶奶盖这一现代配方层与特定古代食疗条目的可靠对应；不将乳、酪传统资料移作奶盖成品分类。
 
 研究底稿：[research.md](../references/entries/milk-cap/research.md) · 冻结摘要：[summary.md](../references/entries/milk-cap/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/milk-cap/mapping.md)。

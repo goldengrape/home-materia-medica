@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.90；Choice confidence 0.88），该项 M：M-0。五味原生分数靠前的是酸 0.39、咸 0.37；感官类推标为（酸 M-IV、辛 M-IV、咸 M-IV）。最高归经 Noul 为脾 0.13，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：四气偏平）：四气**微温(平)**，五味**酸、咸辛**，归经**脾**（方向/提示：阴-(消食)）。辣椒蒜姜+乳酸发酵蔬菜，90人双盲RCT涉代谢指标，酸辛消食醒脾合理；因含辣椒蒜姜宜注微温而非纯平。
+
 韩式泡菜是特定地区与工艺形成的现代饮食制品；本轮不将白菜或其他单味蔬菜传统条目移作泡菜的药性定论。
 
 研究底稿：[research.md](../references/entries/kimchi/research.md) · 冻结摘要：[summary.md](../references/entries/kimchi/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/kimchi/mapping.md)。

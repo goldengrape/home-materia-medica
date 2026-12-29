@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.94；Choice confidence 0.92），该项 M：M-0。五味原生分数相对靠前的是苦 0.25、辛 0.13；具感官依据的项目只作 M-IV 类推（苦 M-IV）。最高归经 Noul 为心 0.13，低于项目读者层展示线；所有方向 Choice 和概率保留在 mapping.md 与原始 JSON，五脏归经及方向 M-0。这些模型分数不是现实世界概率，也不能由高分推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平(微温)**，五味**苦**，归经**心**（方向/提示：阳+）。高浓度意式浓缩咖啡，含咖啡因兴奋作用；Jev判心0.13(阳+)方向正确，但分数比手冲(0.34)低一大截，暴露文风敏感缺陷。
+
 咖啡共享母页的近现代资料不等于本条所有制品的直接传统分类。
 
 研究底稿：[research.md](../references/entries/espresso/research.md) · 冻结摘要：[summary.md](../references/entries/espresso/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/espresso/mapping.md)。

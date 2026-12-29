@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.91；Choice confidence 0.88），该项 M：M-0。五味原生分数靠前的是酸 0.25、甘 0.14；感官类推标为（各味 M-0）。最高归经 Noul 为脾 0.06，低于读者层展示线；完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**淡(微酸)**，归经**无显著归经**（方向/提示：无）。充气饮用水，无长期临床结局；五脏≤0.06属纯底噪，不应判脾阴-。
+
 本条是现代加工饮料，不能将共享软饮资料写成古籍对具体商品的专门分类。
 
 研究底稿：[research.md](../references/entries/sparkling-water/research.md) · 冻结摘要：[summary.md](../references/entries/sparkling-water/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/sparkling-water/mapping.md)。

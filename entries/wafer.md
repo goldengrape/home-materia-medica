@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.39、咸 0.05；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.07，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：中焦负荷）。工业夹心威化，五脏≤0.07属底噪，不应判脾阳+。
+
 现代威化饼是工业烘焙食品；不将其多层结构或配方直接套入古籍食物条目。
 
 研究底稿：[research.md](../references/entries/wafer/research.md) · 冻结摘要：[summary.md](../references/entries/wafer/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/wafer/mapping.md)。

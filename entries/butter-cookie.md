@@ -8,6 +8,8 @@ USDA 记录为 D0（单一数据库食品项），不能代表全部产品；未
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.44、咸 0.05；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.08，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：中焦负荷）。黄油甜饼干，无直接人体结局；五脏≤0.08，不应判脾阳+。
+
 本条是现代烘焙饼干，不把黄油、面粉和糖的单独传统描述叠加为成品结论。
 
 研究底稿：[research.md](../references/entries/butter-cookie/research.md) · 冻结摘要：[summary.md](../references/entries/butter-cookie/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/butter-cookie/mapping.md)。

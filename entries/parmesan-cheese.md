@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.98），该项 M：M-0。五味原生分数靠前的是咸 0.26、甘 0.13；感官类推标为（咸 M-IV）。最高归经 Noul 为脾 0.08，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**咸**，归经**无显著归经**（方向/提示：无）。长熟成硬质高钠奶酪，多作调味；五脏≤0.08，不应判心阳-。
+
 现代地理标示奶酪品类没有与古代本草食品一一对应的可靠证据；传统乳酪记载不用于推断帕玛森的现代功效。
 
 研究底稿：[research.md](../references/entries/parmesan-cheese/research.md) · 冻结摘要：[summary.md](../references/entries/parmesan-cheese/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/parmesan-cheese/mapping.md)。

@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.13、咸 0.07；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.07，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：无）。膨化谷物零食，无成品试验，五脏≤0.07属底噪。
+
 藜麦是安第斯传统作物，但本轮未找到能直接对应现代膨化藜麦脆的传统本草条目；不把全藜麦或藜麦饼干的资料移植为藜麦脆药性。
 
 研究底稿：[research.md](../references/entries/quinoa-crisps/research.md) · 冻结摘要：[summary.md](../references/entries/quinoa-crisps/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/quinoa-crisps/mapping.md)。

@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.98；Choice confidence 0.96），该项 M：M-0。五味原生分数靠前的是甘 0.36、咸 0.08；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.12，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平**，五味**甘**，归经**脾**（方向/提示：阴+(平补)）。低脂牛乳，55人高正常血压交叉试验具参考价值；Jev判平、脾0.12(阴+)合理。
+
 传统牛乳条目没有现代低脂等级区分；不能把古代牛乳记载当作低脂加工品的专属药性或临床效果。
 
 研究底稿：[research.md](../references/entries/low-fat-milk/research.md) · 冻结摘要：[summary.md](../references/entries/low-fat-milk/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/low-fat-milk/mapping.md)。

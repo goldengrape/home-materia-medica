@@ -8,6 +8,8 @@ Rodriguez-Leyva 等 RCT 为 D0（磨碎亚麻籽食品）：110 名外周动脉�
 
 **本草按。** Jev v0.4 的四气 Choice 为**温**（原生倾向分数 0.71；Choice confidence 0.63），该项 M：M-0。五味原生分数靠前的是甘 0.76、辛 0.07；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.19，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：古籍双标/方向错乱）：四气**微温(平)**，五味**甘**，归经**心**（方向/提示：阴-/调脉）。110人外周动脉疾病双盲RCT明确支持降压护脉，且富含纤维通便；Jev受《本草纲目》微温影响判脾0.19(阳+)与心0.17(阳+，助心阳与降压正好相反！)。
+
 《本草纲目》谷部另立“亚麻”条，记有“甘，微温，无毒”，并将胡麻（今常称油麻/芝麻）分列。该条是历史文本记录，不能直接变成现代食疗或临床功效；物种与旧名的对应仍须谨慎。
 
 研究底稿：[research.md](../references/entries/flaxseed/research.md) · 冻结摘要：[summary.md](../references/entries/flaxseed/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/flaxseed/mapping.md)。

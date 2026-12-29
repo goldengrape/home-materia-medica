@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.96；Choice confidence 0.95），该项 M：M-0。五味原生分数相对靠前的是甘 0.24、苦 0.19；具感官依据的项目只作 M-IV 类推（苦 M-IV、甘 M-IV）。最高归经 Noul 为心 0.09，低于项目读者层展示线；所有方向 Choice 和概率保留在 mapping.md 与原始 JSON，五脏归经及方向 M-0。这些模型分数不是现实世界概率，也不能由高分推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平**，五味**甘、苦**，归经**心**（方向/提示：阳+(轻度)）。浓缩+可可+牛乳，含咖啡因与可可碱轻度兴奋兼糖脂负荷；Jev判心0.09(阳+)方向合理但分数偏低。
+
 咖啡共享母页的近现代资料不等于本条所有制品的直接传统分类。
 
 研究底稿：[research.md](../references/entries/mocha/research.md) · 冻结摘要：[summary.md](../references/entries/mocha/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/mocha/mapping.md)。

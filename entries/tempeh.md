@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.23、酸 0.08；感官类推标为（各味 M-0）。最高归经 Noul 为脾 0.15，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平**，五味**甘**，归经**脾**（方向/提示：阳+(补益)）。霉菌发酵整豆蛋白饼，42人试验示血脂改善信号，易消化补益；Jev判脾0.15(阳+)合理。
+
 天贝为印尼发酵大豆食品；本轮未建立与中医古籍豆类条目的直接工艺对应，不用豆类母条替代成品判断。
 
 研究底稿：[research.md](../references/entries/tempeh/research.md) · 冻结摘要：[summary.md](../references/entries/tempeh/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/tempeh/mapping.md)。

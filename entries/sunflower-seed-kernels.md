@@ -8,6 +8,8 @@ Richmond 等随机交叉喂养试验为 D0（葵花籽仁），22 名绝经后 2
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.98），该项 M：M-0。五味原生分数靠前的是甘 0.22、咸 0.11；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.11，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：平补）。仅22人小试验，油脂与蛋白为主；归平补种仁，Jev判脾0.11(阳+)略高。
+
 《本草纲目》中的“葵”主要指传统葵菜/冬葵等，不是可确认的现代向日葵籽仁条目；不将其记录移植到葵花籽仁。
 
 研究底稿：[research.md](../references/entries/sunflower-seed-kernels/research.md) · 冻结摘要：[summary.md](../references/entries/sunflower-seed-kernels/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/sunflower-seed-kernels/mapping.md)。

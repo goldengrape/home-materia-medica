@@ -8,6 +8,8 @@ Fineli 食谱计算记录对该指定食谱为 D0；对其他夹心饼干仅属�
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.97；Choice confidence 0.96），该项 M：M-0。五味原生分数靠前的是甘 0.56、苦 0.06；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.10，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：中焦负荷）。高糖高脂夹心饼干（36.8g糖/100g），Jev判脾0.10(阳+，健脾)与营养事实背离。
+
 夹心饼干是现代复合烘焙点心，不把饼片与馅料的单项传统记载相加为成品结论。
 
 研究底稿：[research.md](../references/entries/sandwich-cookie/research.md) · 冻结摘要：[summary.md](../references/entries/sandwich-cookie/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/sandwich-cookie/mapping.md)。

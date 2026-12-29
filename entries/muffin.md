@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.98；Choice confidence 0.98），该项 M：M-0。五味原生分数靠前的是甘 0.50、酸 0.06；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.12，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：中焦负荷）。常规甜马芬为高糖烘焙品，摘要仅提实验改良小米马芬；Jev判脾0.12(阳+，健脾)误将实验配方泛化。
+
 马芬是现代烘焙甜点；不从谷物、果料或单个功能配料推导整类马芬的古籍本草结论。
 
 研究底稿：[research.md](../references/entries/muffin/research.md) · 冻结摘要：[summary.md](../references/entries/muffin/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/muffin/mapping.md)。
