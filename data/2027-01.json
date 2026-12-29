@@ -1,0 +1,1055 @@
+{
+  "title": "居家本草 · 2027年1月每日日历",
+  "month": "2027-01",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "source_repo": "https://github.com/goldengrape/home-materia-medica",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "weekday": "周五",
+      "lunar_hint": "元旦 · 冬月廿四",
+      "jieqi": "冬至末",
+      "festival": "元旦",
+      "shujiu": "",
+      "moon_phase": "下弦前后",
+      "moon_trend": "渐亏",
+      "moon_illum": 42,
+      "slug": "cappuccino",
+      "title": "卡布奇诺",
+      "volume": "饮品部",
+      "qi": "平",
+      "wei": "甘、苦",
+      "meridian": "心",
+      "verdict": "一致",
+      "nature_flavor_meridian_text": "四气平，五味甘、苦，归经心（阳+，轻度提神，兼牛乳平补）。兼具提神醒脑与牛乳缓冲，不加糖时热量较克制。",
+      "body_text": "卡布奇诺由意式浓缩、热牛奶与厚密奶泡调配，总奶量通常略少于同规格拿铁、咖啡风味更突出，但咖啡因总量同样取决于浓缩份数而非奶泡厚度。",
+      "usage_note": "不额外撒糖粉或加糖浆，按浓缩 shot 数控制全天咖啡因摄入。",
+      "references": [
+        {
+          "text": "Grioni S, Agnoli C, Sieri S, et al. “Espresso Coffee Consumption and Risk of Coronary Heart Disease in a Large Italian Cohort.” PLOS ONE. 2015;10(5):e0126550. DOI: 10.1371/journal.pone.0126550.",
+          "url": "https://doi.org/10.1371/journal.pone.0126550"
+        }
+      ],
+      "image_path": "assets/2027-01-01.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/cappuccino.md"
+    },
+    {
+      "date": "2027-01-02",
+      "weekday": "周六",
+      "lunar_hint": "冬月廿五",
+      "jieqi": "冬至末",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "下弦前后",
+      "moon_trend": "渐亏",
+      "moon_illum": 32,
+      "slug": "kimchi",
+      "title": "韩式泡菜",
+      "volume": "乳酪与发酵部",
+      "qi": "微温(平)",
+      "wei": "酸、咸、辛",
+      "meridian": "脾",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气微温（平），五味酸、咸、辛，归经脾（阴-，酸辛消食开胃）。辣椒蒜姜赋予微温辛香，发酵乳酸有助于解腻醒脾，胃酸过多者不宜多食。",
+      "body_text": "韩式泡菜以大白菜、萝卜配辣椒粉、蒜、姜、鱼露及食盐经乳酸菌发酵而成，含益生发酵产物与香辛料，同时钠含量偏高。一项 90 人参与的 12 周随机试验显示，每日摄入 3 克标准化泡菜粉较安慰剂降低了体脂量；但日常食用的鲜泡菜盐分远高于冻干粉剂，多食易致钠超标。",
+      "usage_note": "当作佐餐小菜每次 30–50 克即可，并减少同餐其他菜肴用盐；优先选冷藏未灭菌的活菌泡菜，高血压人群严控频次。",
+      "references": [
+        {
+          "text": "Lee W, Kwon MS, Yun YR, Choi H, Jung MJ, Hwang H, et al. “Effects of kimchi consumption on body fat and intestinal microbiota in overweight participants: A randomized, double-blind, placebo-controlled, single-center clinical trial.” Journal of Functional Foods. 2024;120:106401. DOI: https://doi.org/10.1016/j.jff.2024.106401.",
+          "url": "https://doi.org/10.1016/j.jff.2024.106401"
+        },
+        {
+          "text": "British Columbia Centre for Disease Control. “Fermented Foods Guideline 3.3: Kimchi.” https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Food/Fermented/Fermented%20Foods%20Guideline%20-%203.3%20Kimchi.pdf.",
+          "url": "https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Food/Fermented/Fermented%20Foods%20Guideline%20-%203.3%20Kimchi.pdf"
+        }
+      ],
+      "image_path": "assets/2027-01-02.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/kimchi.md"
+    },
+    {
+      "date": "2027-01-03",
+      "weekday": "周日",
+      "lunar_hint": "冬月廿六",
+      "jieqi": "冬至末",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "残月",
+      "moon_trend": "渐亏",
+      "moon_illum": 22,
+      "slug": "high-protein-yogurt-snack",
+      "title": "高蛋白酸奶加餐",
+      "volume": "食方与生活场景部",
+      "qi": "平",
+      "wei": "甘、酸",
+      "meridian": "脾",
+      "verdict": "一致",
+      "nature_flavor_meridian_text": "四气平，五味甘、酸，归经脾（阳+，高蛋白乳品加餐补益）。甘酸温和养中、助力肌肉恢复与控食欲，是优质日常蛋白加餐。",
+      "body_text": "高蛋白希腊酸奶作为训练日或控重期的加餐，兼顾高优质蛋白、钙与持久饱腹感。一项为期 12 周的随机训练试验纳入 30 名年轻男性，在结构化抗阻与跳跃训练期间每日多次食用每份含 20 g 蛋白的希腊酸奶，其力量、肌肉厚度与去脂体重增幅均显著大于等能量低蛋白布丁对照组。",
+      "usage_note": "优先选无添加糖的原味高蛋白希腊酸奶（每 100 g 蛋白 ≥8–10 g），可配少量新鲜浆果或肉桂粉提味，避免倒入过量蜂蜜与高糖脆谷物；乳蛋白过敏者回避。",
+      "references": [
+        {
+          "text": "Bridge A, et al. Greek Yogurt and 12 Weeks of Exercise Training on Strength, Muscle Thickness and Body Composition in Lean, Untrained, University-Aged Males. Front Nutr. 2019;6:55. DOI: https://doi.org/10.3389/fnut.2019.00055. PMID: 31114790.",
+          "url": "https://doi.org/10.3389/fnut.2019.00055"
+        },
+        {
+          "text": "Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376-384. DOI: https://doi.org/10.1136/bjsports-2017-097608. PMID: 28698222.",
+          "url": "https://doi.org/10.1136/bjsports-2017-097608"
+        }
+      ],
+      "image_path": "assets/2027-01-03.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/high-protein-yogurt-snack.md"
+    },
+    {
+      "date": "2027-01-04",
+      "weekday": "周一",
+      "lunar_hint": "冬月廿七",
+      "jieqi": "冬至末",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "残月",
+      "moon_trend": "渐亏",
+      "moon_illum": 14,
+      "slug": "freeze-dried-coffee",
+      "title": "冻干咖啡",
+      "volume": "替代与新技术食品部",
+      "qi": "微温",
+      "wei": "苦、微辛",
+      "meridian": "心",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气微温，五味苦、微辛，归经心（阳+，咖啡因提神醒脑）。微温苦香、振奋心神，适合晨间或午后早段提神，傍晚后饮用易扰睡眠。",
+      "body_text": "冻干咖啡通过低温真空升华脱水制成，相比传统喷雾干燥速溶咖啡保留了更丰富的香气与风味物质，但其核心生理活性成分仍是咖啡因。它具备与现磨黑咖啡一致的中枢提神、提升警觉性作用，以及相应的失眠、心悸与胃部刺激边界。",
+      "usage_note": "选购配料表仅有“100% 咖啡豆”的无糖冻干黑咖啡（区分含植脂末与白砂糖的三合一速溶），控制全天总咖啡因在 400 mg 以内，睡前 6–8 小时避免饮用。",
+      "references": [
+        {
+          "text": "Coffea arabica instant coffee—Chemical view and immunomodulating properties. Carbohydrate Polymers. 2014;113:62-70. DOI: https://doi.org/10.1016/j.carbpol.2013.12.068. https://www.sciencedirect.com/science/article/pii/S0144861713012836",
+          "url": "https://doi.org/10.1016/j.carbpol.2013.12.068"
+        }
+      ],
+      "image_path": "assets/2027-01-04.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/freeze-dried-coffee.md"
+    },
+    {
+      "date": "2027-01-05",
+      "weekday": "周二",
+      "lunar_hint": "小寒 · 冬月廿八",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "残月",
+      "moon_trend": "渐亏",
+      "moon_illum": 8,
+      "slug": "cranberry",
+      "title": "蔓越莓",
+      "volume": "新果蔬部",
+      "qi": "平",
+      "wei": "酸、微甘",
+      "meridian": "肾",
+      "verdict": "一致",
+      "nature_flavor_meridian_text": "四气平，五味酸、微甘，归经肾（阴-，清利下焦）。酸敛微涩而走下焦膀胱，是少数具明确泌尿道预防循证支撑的浆果。",
+      "body_text": "蔓越莓酸度极高，富含 A 型原花青素，可抑制大肠杆菌黏附于尿路上皮。2023 年 Cochrane 汇总 50 项随机试验表明，蔓越莓制品（果汁、片剂或胶囊）能降低复发性尿路感染女性及易感儿童的有症状感染风险，但对已经发生的急性尿路感染没有治疗作用。",
+      "usage_note": "市售蔓越莓干与果汁饮料常添加大量蔗糖以掩盖极酸口感，优先选无糖纯汁或标准化提取物；服用华法林者先咨询药师，急性尿路感染须及时就医抗感染。",
+      "references": [
+        {
+          "text": "Williams G, Hahn D, Stephens JH, Craig JC, Hodson EM. ‘Cranberries for preventing urinary tract infections.’ Cochrane Database of Systematic Reviews. 2023;11:CD001321. DOI: https://doi.org/10.1002/14651858.CD001321.pub6.",
+          "url": "https://doi.org/10.1002/14651858.CD001321.pub6"
+        },
+        {
+          "text": "National Center for Complementary and Integrative Health. ‘Herb-Drug Interactions: What the Science Says.’ https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science.",
+          "url": "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science"
+        }
+      ],
+      "image_path": "assets/2027-01-05.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/cranberry.md"
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "周三",
+      "lunar_hint": "冬月廿九",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "残月",
+      "moon_trend": "渐亏",
+      "moon_illum": 3,
+      "slug": "high-protein-yogurt",
+      "title": "高蛋白酸奶",
+      "volume": "乳酪与发酵部",
+      "qi": "平",
+      "wei": "甘、酸",
+      "meridian": "脾",
+      "verdict": "一致",
+      "nature_flavor_meridian_text": "四气平，五味甘、酸，归经脾（阳+，蛋白补益助运）。适合健身增肌、控重或老年人群便捷补充蛋白质。",
+      "body_text": "高蛋白酸奶通过过滤浓缩或外加乳清/酪蛋白提高蛋白含量（每杯常达 12–20 克蛋白）。一项 32 名健康女性参与的等能量急性试验中，14 克蛋白酸奶与 5 克普通酸奶在当餐后的饥饿感与下餐食量上差异不大，其实际优势主要体现在更易凑足全天优质蛋白目标。",
+      "usage_note": "优先选低糖或无添加糖款式，避开用大量果酱调味的高糖高蛋白酸奶；牛奶蛋白过敏者回避。",
+      "references": [
+        {
+          "text": "Ortinau LC, et al. “The effects of increased dietary protein yogurt snack in the afternoon on appetite control and eating initiation in healthy women.” Nutrition Journal. 2013;12:71. DOI: https://doi.org/10.1186/1475-2891-12-71.",
+          "url": "https://doi.org/10.1186/1475-2891-12-71"
+        },
+        {
+          "text": "Razmpoosh E, et al. “Effect of a low energy diet, containing a high protein, probiotic condensed yogurt, on biochemical and anthropometric measurements among women with overweight/obesity: A randomised controlled trial.” Clinical Nutrition ESPEN. 2020;35:194–200. DOI: https://doi.org/10.1016/j.clnesp.2019.10.001.",
+          "url": "https://doi.org/10.1016/j.clnesp.2019.10.001"
+        },
+        {
+          "text": "FDA. “Food Allergies.” https://www.fda.gov/food/food-labeling-nutrition/food-allergies.",
+          "url": "https://www.fda.gov/food/food-labeling-nutrition/food-allergies"
+        },
+        {
+          "text": "李时珍。《本草纲目》卷五十下，兽部“牛乳”及“酪”条。识典古籍本：https://www.shidianguji.com/zh/book/SK1491/chapter/1l94klazfbm7c.",
+          "url": "https://www.shidianguji.com/zh/book/SK1491/chapter/1l94klazfbm7c"
+        }
+      ],
+      "image_path": "assets/2027-01-06.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/high-protein-yogurt.md"
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "周四",
+      "lunar_hint": "冬月三十",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "残月",
+      "moon_trend": "渐亏",
+      "moon_illum": 1,
+      "slug": "electrolyte-tablet-drink",
+      "title": "电解质片饮料",
+      "volume": "营养补充与机能食品部",
+      "qi": "平",
+      "wei": "咸、甘",
+      "meridian": "肾",
+      "verdict": "重大纠偏",
+      "nature_flavor_meridian_text": "四气平，五味咸、甘，归经肾（阴+，补液生津、维持电解质平衡）。高温大汗或腹泻轻度脱水时迅速补充水分与电解质，维持体液稳态。",
+      "body_text": "电解质泡腾片冲调饮品含有钠、钾、镁等矿物质离子与少量糖或代糖，专为高温环境、长时间大量出汗或轻度脱水时补液设计。NATA 运动补液立场文件与运动相关低钠血症共识均强调，补液需匹配出汗量与环境，大量出汗后只狂喝纯白水可能诱发低钠血症，而日常未大量出汗时并无必要常喝电解质水。",
+      "usage_note": "仅在高温户外、长时大汗运动或轻度腹泻补液时按说明冲调饮用；高血压或限钠人群日常饮水选白开水即可，留意部分泡腾片含较高钠或添加糖。",
+      "references": [
+        {
+          "text": "McDermott BP, Anderson SA, Armstrong LE, et al. National Athletic Trainers’ Association Position Statement: Fluid Replacement for the Physically Active. Journal of Athletic Training. 2017;52(9):877–895. DOI: https://doi.org/10.4085/1062-6050-52.9.02.",
+          "url": "https://doi.org/10.4085/1062-6050-52.9.02"
+        },
+        {
+          "text": "Hew-Butler T, Rosner MH, Fowkes-Godek S, et al. Statement of the Third International Exercise-Associated Hyponatremia Consensus Development Conference, Carlsbad, California, 2015. Clinical Journal of Sport Medicine. 2015;25(4):303–320. DOI: https://doi.org/10.1097/JSM.0000000000000221.",
+          "url": "https://doi.org/10.1097/JSM.0000000000000221"
+        }
+      ],
+      "image_path": "assets/2027-01-07.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/electrolyte-tablet-drink.md"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "周五",
+      "lunar_hint": "腊月初一",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "新月（朔）",
+      "moon_trend": "渐盈",
+      "moon_illum": 0,
+      "slug": "cinnamon-roll",
+      "title": "肉桂卷",
+      "volume": "甘食部",
+      "qi": "平(微温)",
+      "wei": "甘、微辛",
+      "meridian": "无显著归经",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气平（微温），五味甘、微辛，归经无显著归经（中焦甜腻负荷）。肉桂赋予微温辛香，但主体仍是高糖烘焙甜品。",
+      "body_text": "肉桂卷是将发酵甜面团卷入肉桂粉、红糖与黄油烤制，出炉后常淋厚重奶油芝士糖霜的点心。肉桂本身虽带辛温香气，但在高糖高脂面团与糖霜主导下，餐后血糖与胰岛素负荷依然很高，不可借肉桂成分将其视作降糖食物。",
+      "usage_note": "选购时优先选不淋厚糖霜的版本，单只常偏大，建议切半分享。",
+      "references": [
+        {
+          "text": "Bao J, Atkinson F, Petocz P, Brand-Miller JC. “Prediction of Postprandial Glycemia and Insulinemia in Lean, Young, Healthy Adults: Glycemic Load Compared With Carbohydrate Content Alone.” The American Journal of Clinical Nutrition. 2011;93(5):984–996. DOI: https://doi.org/10.3945/ajcn.110.005033.",
+          "url": "https://doi.org/10.3945/ajcn.110.005033"
+        }
+      ],
+      "image_path": "assets/2027-01-08.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/cinnamon-roll.md"
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "周六",
+      "lunar_hint": "入三九 · 腊月初二",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "入三九",
+      "moon_phase": "娥眉渐盈",
+      "moon_trend": "渐盈",
+      "moon_illum": 2,
+      "slug": "pistachio",
+      "title": "开心果",
+      "volume": "坚果种仁部",
+      "qi": "温",
+      "wei": "甘、微辛",
+      "meridian": "脾",
+      "verdict": "一致",
+      "nature_flavor_meridian_text": "四气温，五味甘、微辛，归经脾（阳+，调中温补）。坚果油脂与蛋白质密度高，温润养中，适用于适量替代精制加餐；盐焗或糖衣款因钠糖负荷高，不再适用此温补定性。",
+      "body_text": "开心果即阿月浑子（*Pistacia vera*）种仁，富含单不饱和脂肪、膳食纤维与植物蛋白。《本草纲目》转引《本草拾遗》记其辛温涩，《饮膳正要》记其味甘、调中顺气。 现代人体试验集中在原味整仁：糖尿病前期成人每日食用 57 克等能量开心果可改善空腹血糖、胰岛素及 HOMA-IR；另一项 12 周试验中，餐前各食 30 克使 HbA1c 较对照下降 0.2 个百分点。不过，夜间加餐场景下的试验未见血糖或血脂差异，具体获益与进食时机及整体饮食替换密切相关。",
+      "usage_note": "优先选原味、无盐烘焙整仁，日常以一小把（约 25–30 克）为宜，避免当作无节制的夜宵零食；树坚果过敏者回避（与腰果存在交叉反应）。",
+      "references": [
+        {
+          "text": "Hernández-Alonso P, Salas-Salvadó J, Baldrich-Mora M, Juanola-Falgarona M, Bulló M. “Beneficial Effect of Pistachio Consumption on Glucose Metabolism, Insulin Resistance, Inflammation, and Related Metabolic Risk Markers: A Randomized Clinical Trial.” Diabetes Care. 2014;37(11):3098–3105. DOI: https://doi.org/10.2337/dc14-1431.",
+          "url": "https://doi.org/10.2337/dc14-1431"
+        },
+        {
+          "text": "Riley TM, Kris-Etherton PM, Hart T, Petersen K. “Intake of Pistachios as a Nighttime Snack Has Similar Effects on Short- and Longer-Term Glycemic Control Compared with Education to Consume 1–2 Carbohydrate Exchanges in Adults with Prediabetes: A 12-Wk Randomized Crossover Trial.” The Journal of Nutrition. 2024. DOI: https://doi.org/10.1016/j.tjnut.2024.01.021.",
+          "url": "https://doi.org/10.1016/j.tjnut.2024.01.021"
+        },
+        {
+          "text": "Ashwini K, Abirami K, Gayathri R, et al. “Effect of Premeal Pistachio Supplementation on Cardiometabolic Risk Factors among Asian Indian Adults with Prediabetes: A Randomized Controlled Trial.” The Journal of Nutrition. 2025;155(3):899–909. DOI: https://doi.org/10.1016/j.tjnut.2024.12.005.",
+          "url": "https://doi.org/10.1016/j.tjnut.2024.12.005"
+        },
+        {
+          "text": "李时珍：《本草纲目》卷三十，“阿月浑子”条（转引《本草拾遗》《海药本草》）。https://zh.wikisource.org/zh-hans/本草綱目_(四庫全書本)/卷30.",
+          "url": "https://zh.wikisource.org/zh-hans/本草綱目_(四庫全書本)/卷30"
+        },
+        {
+          "text": "忽思慧：《饮膳正要》卷三，“必思答”条。https://zh.wikisource.org/zh-hans/飲膳正要/果品.",
+          "url": "https://zh.wikisource.org/zh-hans/飲膳正要/果品"
+        }
+      ],
+      "image_path": "assets/2027-01-09.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/pistachio.md"
+    },
+    {
+      "date": "2027-01-10",
+      "weekday": "周日",
+      "lunar_hint": "腊月初三",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "娥眉渐盈",
+      "moon_trend": "渐盈",
+      "moon_illum": 6,
+      "slug": "curry-cube",
+      "title": "咖喱块",
+      "volume": "调味与甜味料部",
+      "qi": "微温",
+      "wei": "咸、辛",
+      "meridian": "无显著归经",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气微温，五味咸、辛，无显著归经。辛香微温、开胃下饭，但油脂与钠偏高，无独立脏腑补泻作用。",
+      "body_text": "日式咖喱块通常以棕榈油或牛油、小麦粉、咖喱香辛料、糖与食盐压制成型，煮后能迅速勾芡增稠。参照中国调味品标签研究中 61 款其他固体复合调味料（钠中位数 4,630 mg/100g）的水平，咖喱块在提供辛香风味的同时，饱和脂肪与钠含量均明显高于纯咖喱粉。",
+      "usage_note": "按包装建议块数与实际锅量折算每份摄入，烹调时不再额外加盐，多配土豆以外的西兰花、胡萝卜与瘦肉平衡营养；减脂期可用纯咖喱粉替代。",
+      "references": [
+        {
+          "text": "Lv W, Ding X, Liu Y, Ma A, Yang Y, Wang Z, Gao C. Evaluating the Energy and Core Nutrients of Condiments in China. Nutrients. 2023;15(20):4346. DOI: https://doi.org/10.3390/nu15204346.",
+          "url": "https://doi.org/10.3390/nu15204346"
+        }
+      ],
+      "image_path": "assets/2027-01-10.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/curry-cube.md"
+    },
+    {
+      "date": "2027-01-11",
+      "weekday": "周一",
+      "lunar_hint": "腊月初四",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "娥眉渐盈",
+      "moon_trend": "渐盈",
+      "moon_illum": 12,
+      "slug": "energy-drink",
+      "title": "能量饮料",
+      "volume": "饮品部",
+      "qi": "平(偏温)",
+      "wei": "甘、微辛",
+      "meridian": "心",
+      "verdict": "一致",
+      "nature_flavor_meridian_text": "四气平（偏温），五味甘、微辛，归经心（阳+，强力提神）。大剂量咖啡因与复合兴奋成分直振心阳，极易诱发心悸、焦虑、血压波动与失眠。",
+      "body_text": "能量饮料是以高剂量咖啡因（常配牛磺酸、B 族维生素、瓜拉纳及大量糖或代糖）为核心的功能性提神饮品。交叉试验与运动荟萃分析显示，大容量饮用可短时升高心率与收缩压，部分高剂量配方还会引起一过性 QTc 间期延长，心血管刺激强度高于单纯小杯咖啡。",
+      "usage_note": "务必核对整罐咖啡因总量并计入全天咖啡因额度；儿童青少年、孕期人群及心律失常者应避免饮用，切勿与酒精混饮。",
+      "references": [
+        {
+          "text": "Fletcher EA, Lacey CS, Aaron M, Kolasa M, Occiano A, Shah SA. “Randomized Controlled Trial of High-Volume Energy Drink Versus Caffeine Consumption on ECG and Hemodynamic Parameters.” Journal of the American Heart Association. 2017;6(5):e004448. DOI: https://doi.org/10.1161/JAHA.116.004448.",
+          "url": "https://doi.org/10.1161/JAHA.116.004448"
+        },
+        {
+          "text": "Grinberg N, Benkhedda K, Barber J, Krahn AD, La Vieille S. “Effects of Caffeinated Energy Drinks on Cardiovascular Responses during Exercise in Healthy Adults: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.” Applied Physiology, Nutrition, and Metabolism. 2022. DOI: https://doi.org/10.1139/apnm-2021-0807.",
+          "url": "https://doi.org/10.1139/apnm-2021-0807"
+        },
+        {
+          "text": "EFSA Panel on Dietetic Products, Nutrition and Allergies (NDA). “Scientific Opinion on the Safety of Caffeine.” EFSA Journal. 2015;13(5):4102. DOI: https://doi.org/10.2903/j.efsa.2015.4102.",
+          "url": "https://doi.org/10.2903/j.efsa.2015.4102"
+        }
+      ],
+      "image_path": "assets/2027-01-11.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/energy-drink.md"
+    },
+    {
+      "date": "2027-01-12",
+      "weekday": "周二",
+      "lunar_hint": "腊月初五",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "娥眉渐盈",
+      "moon_trend": "渐盈",
+      "moon_illum": 19,
+      "slug": "hot-sour-vermicelli",
+      "title": "酸辣粉",
+      "volume": "谷物主食部",
+      "qi": "微温",
+      "wei": "辛、酸、咸",
+      "meridian": "无显著归经",
+      "verdict": "重大纠偏",
+      "nature_flavor_meridian_text": "四气微温，五味辛、酸、咸，归经无显著归经（高钠辛辣酸粉负荷）。重辣重盐开胃刺激，并无消积化湿作用。",
+      "body_text": "酸辣粉以红薯淀粉粉条配大量辣椒油、醋包、高钠调味粉与油炸黄豆构成，几乎纯为精制淀粉、油脂与食盐，蛋白质与新鲜蔬菜严重匮乏，辛酸热辣易刺激消化道。",
+      "usage_note": "偶食解馋时调料包与辣油减半、少喝汤，自加鸡蛋与烫生菜；胃酸过多、反流及胃溃疡者回避。",
+      "references": [
+        {
+          "text": "Centre for Food Safety, Hong Kong SAR Government, and Consumer Council. ‘Sodium and Energy Contents of Asian-style Noodles-in-soup Dishes.’ https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_n_01_24.html.",
+          "url": "https://www.cfs.gov.hk/english/programme/programme_rafs/programme_rafs_n_01_24.html"
+        }
+      ],
+      "image_path": "assets/2027-01-12.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/hot-sour-vermicelli.md"
+    },
+    {
+      "date": "2027-01-13",
+      "weekday": "周三",
+      "lunar_hint": "腊月初六",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "娥眉渐盈",
+      "moon_trend": "渐盈",
+      "moon_illum": 28,
+      "slug": "pine-nut-kernels",
+      "title": "松子仁",
+      "volume": "坚果种仁部",
+      "qi": "平(微温)",
+      "wei": "甘",
+      "meridian": "肺",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气平（微温），五味甘，归经肺（阴+，润燥滑肠）。油脂丰润，适量食用有助于缓解干燥便秘，便溏腹泻者多食则易滑肠。",
+      "body_text": "松子仁富含多不饱和脂肪酸（含松油酸）、脂溶性维生素与矿物质，传统本草“海松子”多言其甘温润燥、滑肠通便。现代人体研究多集中于松子油提取物对食欲的影响（结果不一），整仁的临床试验仍较少，实际价值仍以润燥补脂为主。",
+      "usage_note": "选原味开口或脱壳原色松仁，密封冷藏防油脂哈败，每日 15–20 克即可；松子及树坚果过敏者回避。",
+      "references": [
+        {
+          "text": "Hughes GM, Boyland EJ, Williams NJ, Mennen L, Scott C, Kirkham TC, Harrold JA, Halford JCG, Blundell JE, Rogers PJ. “The effect of Korean pine nut oil (PinnoThin™) on food intake, feeding behaviour and appetite: A double-blind placebo-controlled trial.” Lipids in Health and Disease. 2008;7:6. DOI: https://doi.org/10.1186/1476-511X-7-6.",
+          "url": "https://doi.org/10.1186/1476-511X-7-6"
+        },
+        {
+          "text": "“No effects of Korean pine nut triacylglycerol on satiety and energy intake.” Nutrition & Metabolism. 2011;8:79. DOI: https://doi.org/10.1186/1743-7075-8-79.",
+          "url": "https://doi.org/10.1186/1743-7075-8-79"
+        },
+        {
+          "text": "李时珍。《本草纲目》卷三十一“海松子”条（引《开宝本草》）。维基文库：《本草纲目（四库全书本）/卷31》。https://zh.wikisource.org/zh-hans/本草綱目_(四庫全書本)/卷31。访问日期：2026-09-24。",
+          "url": "https://zh.wikisource.org/zh-hans/本草綱目_(四庫全書本)/卷31。访问日期：2026-09-24。"
+        }
+      ],
+      "image_path": "assets/2027-01-13.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/pine-nut-kernels.md"
+    },
+    {
+      "date": "2027-01-14",
+      "weekday": "周四",
+      "lunar_hint": "腊月初七",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "娥眉渐盈",
+      "moon_trend": "渐盈",
+      "moon_illum": 38,
+      "slug": "meat-skewers",
+      "title": "烤肉串",
+      "volume": "复合餐食部",
+      "qi": "温",
+      "wei": "咸、辛",
+      "meridian": "无显著归经",
+      "verdict": "重大纠偏",
+      "nature_flavor_meridian_text": "四气温，五味咸、辛，无显著归经。明火炭烤叠加孜然辣椒偏温燥，且伴随多环芳烃与杂环胺等高温烤焦物风险。",
+      "body_text": "烤肉串通常将牛羊猪肉切块以明火炭烤，并撒入大量孜然、辣椒粉与食盐，兼具高脂、高钠与辛温燥热特征。中国一项针对 25 类街头烧烤食品的 HPLC 检测显示，其中 8 类样品的苯并[a]芘超过中国限值，14 类被风险模型评估为暴露升高，尤以烤牛肉样品的苯并[a]芘含量最高。",
+      "usage_note": "烤制时避免明火直接接触肉串并切除焦黑部位，优先用电烤或锡纸隔火烤；同餐多搭配新鲜蔬果，并确保生熟器具分开。",
+      "references": [
+        {
+          "text": "Yu J, Wang Z, Wu W, Yuan L, Yang Z, Wang S, Cai X. Distribution of polycyclic aromatic hydrocarbons and carcinogenic risk assessment in street-barbecued foods in China. Journal of Food Composition and Analysis. 2025;137(A):106890. DOI: https://doi.org/10.1016/j.jfca.2024.106890.",
+          "url": "https://doi.org/10.1016/j.jfca.2024.106890"
+        }
+      ],
+      "image_path": "assets/2027-01-14.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/meat-skewers.md"
+    },
+    {
+      "date": "2027-01-15",
+      "weekday": "周五",
+      "lunar_hint": "腊八节 · 腊月初八",
+      "jieqi": "小寒",
+      "festival": "腊八节",
+      "shujiu": "",
+      "moon_phase": "盈凸月",
+      "moon_trend": "渐盈",
+      "moon_illum": 49,
+      "slug": "mixed-grain-rice",
+      "title": "杂粮饭",
+      "volume": "谷物主食部",
+      "qi": "平",
+      "wei": "甘",
+      "meridian": "脾",
+      "verdict": "一致",
+      "nature_flavor_meridian_text": "四气平，五味甘，归经脾（阳+，多谷互补养中）。稳糖耐饱，适合作为日常家庭主食结构升级方案。",
+      "body_text": "杂粮饭将糙米、燕麦米、小米、黑米、藜麦与红豆、鹰嘴豆、扁豆等杂豆混煮，实现谷豆氨基酸互补并显著提升膳食纤维。一项 13 名 2 型糖尿病成人餐食试验中，60% 白米配 40% 豆类及种子的混合饭使 3 小时餐后血糖曲线较纯白米下降 21%。",
+      "usage_note": "杂豆与整粒粗粮提前浸泡 4 小时以上或用杂粮模式煮软；消化功能偏弱、胃溃疡急性期或幼儿适当提高白米比例。",
+      "references": [
+        {
+          "text": "Zhang Z, Kane JG, Liu A, Venn BJ. ‘Benefits of a rice mix on glycaemic control in Asian people with type 2 diabetes: A randomised trial.’ Nutrition & Dietetics. 2016;73(2):125–131. DOI: https://doi.org/10.1111/1747-0080.12158.",
+          "url": "https://doi.org/10.1111/1747-0080.12158"
+        }
+      ],
+      "image_path": "assets/2027-01-15.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/mixed-grain-rice.md"
+    },
+    {
+      "date": "2027-01-16",
+      "weekday": "周六",
+      "lunar_hint": "腊月初九",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "上弦月",
+      "moon_trend": "渐盈",
+      "moon_illum": 59,
+      "slug": "late-night-barbecue",
+      "title": "夜间烧烤",
+      "volume": "食方与生活场景部",
+      "qi": "温",
+      "wei": "咸、辛",
+      "meridian": "无显著归经",
+      "verdict": "重大纠偏",
+      "nature_flavor_meridian_text": "四气温，五味咸、辛，无显著归经。夜间重油重辣温燥夜宵负荷，易伤胃肠黏膜并干扰深睡质量。",
+      "body_text": "夜间烧烤把高脂高钠辛辣烤肉与延迟进食的昼夜节律失调叠加在一起。受控晚餐时点试验证实 22:00 进餐会显著扰乱夜间及次晨糖脂代谢；美国国家癌症研究所亦指出明火高温炙烤肉类会生成杂环胺与多环芳烃，深夜饱食温燥烤串更易诱发胃食管反流与入睡困难。",
+      "usage_note": "若夜间社交难避烧烤，尽量将时间提前、多点烤蔬菜菌菇与少油海鲜、切除焦黑部分，七分饱即停，且饭后至少间隔 2–3 小时再平躺入睡。",
+      "references": [
+        {
+          "text": "National Cancer Institute. Chemicals in Meat Cooked at High Temperatures and Cancer Risk. https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/cooked-meats-fact-sheet",
+          "url": "https://www.cancer.gov/about-cancer/causes-prevention/risk/diet/cooked-meats-fact-sheet"
+        },
+        {
+          "text": "Gu C, et al. Metabolic Effects of Late Dinner in Healthy Volunteers—A Randomized Crossover Clinical Trial. J Clin Endocrinol Metab. 2020;105(8):2789-2802. DOI: https://doi.org/10.1210/clinem/dgaa354. PMID: 32525525.",
+          "url": "https://doi.org/10.1210/clinem/dgaa354"
+        }
+      ],
+      "image_path": "assets/2027-01-16.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/late-night-barbecue.md"
+    },
+    {
+      "date": "2027-01-17",
+      "weekday": "周日",
+      "lunar_hint": "腊月初十",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "盈凸月",
+      "moon_trend": "渐盈",
+      "moon_illum": 69,
+      "slug": "butter",
+      "title": "黄油",
+      "volume": "乳酪与发酵部",
+      "qi": "平(微温)",
+      "wei": "甘、微咸",
+      "meridian": "无显著归经",
+      "verdict": "重大纠偏",
+      "nature_flavor_meridian_text": "四气平（微温），五味甘、微咸，归经无显著归经（中焦高饱和脂肪负荷）。香味浓郁但纯属厚腻动物油脂，无健脾作用。",
+      "body_text": "黄油由牛乳乳脂搅打浓缩而成，脂肪含量逾 80%，其中超过一半为饱和脂肪酸。一项 94 人参与的 4 周随机试验显示，每日摄入 50 克黄油显著升高 LDL-C，升幅高于等量特级初榨橄榄油与椰子油。世界卫生组织建议限制饱和脂肪并优先用不饱和植物油替代。",
+      "usage_note": "仅作烘焙提香或偶尔少量煎烤调味（每次 5–10 克），日常烹调主油优先选用橄榄油、菜籽油或茶籽油等不饱和植物油；乳蛋白过敏者回避。",
+      "references": [
+        {
+          "text": "Khaw KT, Sharp SJ, Finikarides L, Afzal I, Lentjes MAH, Luben R, et al. “Randomised trial of coconut oil, olive oil or butter on blood lipids and other cardiovascular risk factors in healthy men and women.” BMJ Open. 2018;8(3):e020167. DOI: https://doi.org/10.1136/bmjopen-2017-020167.",
+          "url": "https://doi.org/10.1136/bmjopen-2017-020167"
+        },
+        {
+          "text": "Pimpin L, Wu J, Haskelberg H, Del Gobbo L, Mozaffarian D. “Is Butter Back? A Systematic Review and Meta-Analysis of Butter Consumption and Risk of Cardiovascular Disease, Diabetes, and Total Mortality.” PLOS ONE. 2016;11(6):e0158118. DOI: https://doi.org/10.1371/journal.pone.0158118.",
+          "url": "https://doi.org/10.1371/journal.pone.0158118"
+        },
+        {
+          "text": "World Health Organization. “Saturated fatty acid and trans-fatty acid intake for adults and children: WHO guideline.” 2023. https://www.who.int/publications/i/item/9789240073630.",
+          "url": "https://www.who.int/publications/i/item/9789240073630"
+        },
+        {
+          "text": "U.S. Food and Drug Administration. “Food Allergies.” https://www.fda.gov/food/food-labeling-nutrition/food-allergies.",
+          "url": "https://www.fda.gov/food/food-labeling-nutrition/food-allergies"
+        }
+      ],
+      "image_path": "assets/2027-01-17.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/butter.md"
+    },
+    {
+      "date": "2027-01-18",
+      "weekday": "周一",
+      "lunar_hint": "入四九 · 腊月十一",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "入四九",
+      "moon_phase": "盈凸月",
+      "moon_trend": "渐盈",
+      "moon_illum": 78,
+      "slug": "black-pepper-sauce",
+      "title": "黑胡椒酱",
+      "volume": "调味与甜味料部",
+      "qi": "微温",
+      "wei": "咸、辛",
+      "meridian": "无显著归经",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气微温，五味咸、辛，无显著归经。辛香高钠复合调味酱，微温开胃，无特定脏腑补泻作用。",
+      "body_text": "黑胡椒酱以黑胡椒碎、酱油、淀粉、糖、油及高汤粉熬制而成，常浇淋于牛排、铁板饭或意面上。这类半固体复合酱兼具高钠与较高糖脂，单份牛排若将整包黑胡椒酱全部浇淋，仅酱料就会贡献可观的额外盐分。",
+      "usage_note": "吃牛排或鸡胸肉时优先用现磨纯黑胡椒配极少许海盐替代成品黑胡椒酱；使用成品酱时减半淋用并核对钠标签。",
+      "references": [
+        {
+          "text": "Lv W, Ding X, Liu Y, Ma A, Yang Y, Wang Z, Gao C. Evaluating the Energy and Core Nutrients of Condiments in China. Nutrients. 2023;15(20):4346. DOI: https://doi.org/10.3390/nu15204346.",
+          "url": "https://doi.org/10.3390/nu15204346"
+        },
+        {
+          "text": "Tan M, He FJ, Ding J, Li Y, Zhang P, MacGregor GA. Salt content of sauces in the UK and China: cross-sectional surveys. BMJ Open. 2019;9(9):e025623. DOI: https://doi.org/10.1136/bmjopen-2018-025623.",
+          "url": "https://doi.org/10.1136/bmjopen-2018-025623"
+        }
+      ],
+      "image_path": "assets/2027-01-18.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/black-pepper-sauce.md"
+    },
+    {
+      "date": "2027-01-19",
+      "weekday": "周二",
+      "lunar_hint": "腊月十二",
+      "jieqi": "小寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "盈凸月",
+      "moon_trend": "渐盈",
+      "moon_illum": 86,
+      "slug": "durian",
+      "title": "榴莲",
+      "volume": "新果蔬部",
+      "qi": "温",
+      "wei": "甘",
+      "meridian": "脾",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气温，五味甘，归经脾（阳+，高能甘厚温补，过食易滞生热）。温润厚味，少量可快速补能，多食易助湿生热、咽干口燥。",
+      "body_text": "榴莲是少数同时高糖、高脂肪、高能量的热带水果（约 147 千卡/100 克）。一项 16 名健康成人的 3 小时急性交叉试验显示，单次食用 250 克榴莲（约 368 千卡）后短时甘油三酯与心率均上升，血糖升幅与等热量香蕉相近。其丰富的热量与油脂使之过食极易腹胀腻滞。",
+      "usage_note": "单次控制在 100 克（约 1–2 瓣小果肉）以内，糖尿病、肥胖及血脂偏高者严格限量，避免临睡前大吃。",
+      "references": [
+        {
+          "text": "Yiin CL, Yeo MTY, Kang Y, Ng SM, Bi X, Henry CJ. ‘Comparative Effects of Durian and Banana Consumption on Thermic Effect of Food and Metabolic Responses in Healthy Adults.’ Journal of the American Nutrition Association. 2025;44(4):283–291. DOI: https://doi.org/10.1080/27697061.2024.2426563.",
+          "url": "https://doi.org/10.1080/27697061.2024.2426563"
+        },
+        {
+          "text": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. https://fdc.nal.usda.gov/",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "image_path": "assets/2027-01-19.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/durian.md"
+    },
+    {
+      "date": "2027-01-20",
+      "weekday": "周三",
+      "lunar_hint": "大寒 · 腊月十三",
+      "jieqi": "大寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "盈凸月",
+      "moon_trend": "渐盈",
+      "moon_illum": 93,
+      "slug": "hotpot",
+      "title": "火锅",
+      "volume": "复合餐食部",
+      "qi": "微温",
+      "wei": "咸、辛（视锅底）",
+      "meridian": "无显著归经",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气微温，五味咸、辛（视锅底而定），无显著归经。清汤菌汤锅相对平和，牛油麻辣锅偏温燥，核心风险在于过量进食与高钠油碟。",
+      "body_text": "火锅的营养与负荷取决于锅底、蘸料与食材结构。重庆一项为期一年的直接称重调查显示，火锅消费者人均每餐进食高达 588.7 g，其中约 70% 为动物性食物；叠加红油锅底、久煮溶出的钠与嘌呤，以及麻酱油碟，极易造成单餐能量、饱和脂肪与钠过量。",
+      "usage_note": "优先选鸳鸯锅或清汤番茄锅，先涮蔬菜、菌菇、豆制品与鱼虾再吃瘦肉，蘸料以醋、蒜泥、葱花、小米辣替代厚重油碟，不喝久煮老汤。",
+      "references": [
+        {
+          "text": "Pang M, Zhang Q, Zhou J, et al. Dietary patterns and environmental impacts of Chongqing hotpot in China. Resources, Conservation and Recycling. 2023;198:107118. DOI: https://doi.org/10.1016/j.resconrec.2023.107118.",
+          "url": "https://doi.org/10.1016/j.resconrec.2023.107118"
+        },
+        {
+          "text": "Du W, Wang H, Zhang J, Zhang X, Wei N, Li Y, Tan M, Zhang P, He FJ. Sodium content of restaurant dishes in China: a cross-sectional survey. Nutrition Journal. 2022;21:10. DOI: https://doi.org/10.1186/s12937-022-00762-4.",
+          "url": "https://doi.org/10.1186/s12937-022-00762-4"
+        }
+      ],
+      "image_path": "assets/2027-01-20.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/hotpot.md"
+    },
+    {
+      "date": "2027-01-21",
+      "weekday": "周四",
+      "lunar_hint": "腊月十四",
+      "jieqi": "大寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "盈凸月",
+      "moon_trend": "渐盈",
+      "moon_illum": 97,
+      "slug": "flaxseed",
+      "title": "亚麻籽",
+      "volume": "坚果种仁部",
+      "qi": "微温(平)",
+      "wei": "甘",
+      "meridian": "心",
+      "verdict": "重大纠偏",
+      "nature_flavor_meridian_text": "四气微温（平），五味甘，归经心（阴-，轻度舒脉降压，兼润肠）。磨碎籽仁兼具血管代谢调节与润肠通便之效，是少数具明确双盲降压人体试验的种仁食品。",
+      "body_text": "亚麻籽富含 α-亚麻酸（ALA）、木酚素与膳食纤维。一项 110 名外周动脉疾病患者参与的双盲随机对照试验显示，每日食用含 30 克磨碎亚麻籽的食品持续 6 个月，较安慰剂显著降低收缩压约 10 mmHg、舒张压约 7 mmHg，基线血压较高者降幅更明显。整粒吞服外壳难以消化，需研磨后方可充分吸收。",
+      "usage_note": "买整籽现磨或选避光冷藏的亚麻籽粉，每日 10–20 克拌入燕麦或酸奶中食用，开封后冷藏防氧化；不可自行替代降压药。",
+      "references": [
+        {
+          "text": "Rodriguez-Leyva D, Weighell W, Edel AL, LaVallee R, Dibrov E, Pinneker R, et al. “Potent antihypertensive action of dietary flaxseed in hypertensive patients.” Hypertension. 2013;62(6):1081–1089. DOI: https://doi.org/10.1161/HYPERTENSIONAHA.113.02094. PMID: 24126178.",
+          "url": "https://doi.org/10.1161/HYPERTENSIONAHA.113.02094"
+        },
+        {
+          "text": "“Flaxseed supplementation on glucose control and insulin sensitivity: a systematic review and meta-analysis of 25 randomized, placebo-controlled trials.” Nutrition Reviews. 2017. DOI: https://doi.org/10.1093/nutrit/nux052.",
+          "url": "https://doi.org/10.1093/nutrit/nux052"
+        },
+        {
+          "text": "“Effect of flaxseed supplementation on blood pressure: a systematic review and dose–response meta-analysis of randomized clinical trials.” Food & Function. 2023. DOI: https://doi.org/10.1039/D2FO02566C.",
+          "url": "https://doi.org/10.1039/D2FO02566C"
+        },
+        {
+          "text": "李时珍.《本草綱目》谷部·亞麻条（含释名、集解、气味、主治）；维基文库所录文本：https://zh.wikisource.org/wiki/本草綱目/穀之一. Accessed 2026-09-24.",
+          "url": "https://zh.wikisource.org/wiki/本草綱目/穀之一"
+        }
+      ],
+      "image_path": "assets/2027-01-21.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/flaxseed.md"
+    },
+    {
+      "date": "2027-01-22",
+      "weekday": "周五",
+      "lunar_hint": "腊月十五",
+      "jieqi": "大寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "满月（望）",
+      "moon_trend": "渐盈",
+      "moon_illum": 100,
+      "slug": "french-fries",
+      "title": "薯条",
+      "volume": "速食与零食部",
+      "qi": "微温",
+      "wei": "咸、甘",
+      "meridian": "无显著归经",
+      "verdict": "重大纠偏",
+      "nature_flavor_meridian_text": "四气微温，五味咸、甘，归经无显著归经（高温油炸淀粉负荷）。高油高盐高 GI，高频食用不利血糖、血脂与体重控制。",
+      "body_text": "薯条为马铃薯条经高温深炸加盐制成，集合了高升糖淀粉、氧化高温油脂、高钠与丙烯酰胺。纳入 205,107 人的三项美国大型前瞻队列分析显示，每周多吃 3 份薯条与 2 型糖尿病发病风险升高 20% 显著相关（HR 1.20）。",
+      "usage_note": "外食快餐尽量用玉米杯或生菜替代薯条；自制时用空气炸锅少油烤制并减盐，少蘸高糖番茄酱或芝士酱。",
+      "references": [
+        {
+          "text": "Mousavi SM, Gu X, Imamura F, AlEssa HB, Devinsky O, Sun Q, et al. ‘Total and specific potato intake and risk of type 2 diabetes: results from three US cohort studies and a substitution meta-analysis of prospective cohorts.’ BMJ. 2025;390:e082121. DOI: https://doi.org/10.1136/bmj-2024-082121.",
+          "url": "https://doi.org/10.1136/bmj-2024-082121"
+        }
+      ],
+      "image_path": "assets/2027-01-22.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/french-fries.md"
+    },
+    {
+      "date": "2027-01-23",
+      "weekday": "周六",
+      "lunar_hint": "尾牙 · 腊月十六",
+      "jieqi": "大寒",
+      "festival": "尾牙",
+      "shujiu": "",
+      "moon_phase": "亏凸月",
+      "moon_trend": "渐亏",
+      "moon_illum": 100,
+      "slug": "grilled-fish",
+      "title": "烤鱼",
+      "volume": "复合餐食部",
+      "qi": "微温",
+      "wei": "辛、咸",
+      "meridian": "无显著归经",
+      "verdict": "重大纠偏",
+      "nature_flavor_meridian_text": "四气微温，五味辛、咸，无显著归经。重油重辣汤底覆盖了鱼肉本身的清淡优势，偏温燥高钠。",
+      "body_text": "现代餐饮烤鱼多将整鱼先烤或油炸定型，再浸入大量麻辣、豆豉或蒜香红油高钠汤底中持续加热，与家常清蒸鱼营养截然不同。参照中国餐馆高钠汤菜（每份钠中位数 2,543.7 mg）及烧烤水产加工特点，其油脂与钠负荷均显著偏高。",
+      "usage_note": "点餐优先选清淡蒜香、青花椒或番茄微辣底，少泡吸油配菜（如腐竹、年糕），多配青菜豆芽，且不喝锅底油汤；鱼类过敏者回避。",
+      "references": [
+        {
+          "text": "Yu J, Wang Z, Wu W, Yuan L, Yang Z, Wang S, Cai X. Distribution of polycyclic aromatic hydrocarbons and carcinogenic risk assessment in street-barbecued foods in China. Journal of Food Composition and Analysis. 2025;137(A):106890. DOI: https://doi.org/10.1016/j.jfca.2024.106890.",
+          "url": "https://doi.org/10.1016/j.jfca.2024.106890"
+        },
+        {
+          "text": "Du W, Wang H, Zhang J, Zhang X, Wei N, Li Y, Tan M, Zhang P, He FJ. Sodium content of restaurant dishes in China: a cross-sectional survey. Nutrition Journal. 2022;21:10. DOI: https://doi.org/10.1186/s12937-022-00762-4.",
+          "url": "https://doi.org/10.1186/s12937-022-00762-4"
+        }
+      ],
+      "image_path": "assets/2027-01-23.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/grilled-fish.md"
+    },
+    {
+      "date": "2027-01-24",
+      "weekday": "周日",
+      "lunar_hint": "腊月十七",
+      "jieqi": "大寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "亏凸月",
+      "moon_trend": "渐亏",
+      "moon_illum": 98,
+      "slug": "yogurt-fruit-bowl",
+      "title": "酸奶水果碗",
+      "volume": "食方与生活场景部",
+      "qi": "平",
+      "wei": "甘、酸",
+      "meridian": "脾",
+      "verdict": "一致",
+      "nature_flavor_meridian_text": "四气平，五味甘、酸，归经脾（阳+，均衡轻餐组合）。无糖酸奶配鲜果与少量坚果温和养中、饱腹感佳，适合早餐或下午加餐。",
+      "body_text": "酸奶水果碗以酸奶为基底，搭配浆果、香蕉等鲜果与少量燕麦或坚果，兼具乳蛋白、钙、膳食纤维与天然抗氧化成分。小型人体交叉试验提示，浆果与碳水同食可温和缓冲餐后血糖与胰岛素波动；不过若选用含糖风味酸奶并叠加大量蜂蜜、果干与高糖脆麦片，整碗热量与游离糖会迅速超标。",
+      "usage_note": "基底务必选无添加糖的纯酸奶或希腊酸奶，水果优选蓝莓、草莓、猕猴桃等低升糖品类，少放淋酱与糖烤麦片；脾胃畏寒者可室温回温片刻再食。",
+      "references": [
+        {
+          "text": "Anuyahong T, Chusak C, Thilavech T, Adisakwattana S. Postprandial Effect of Yogurt Enriched with Anthocyanins from Riceberry Rice on Glycemic Response and Antioxidant Capacity in Healthy Adults. Nutrients. 2020;12(10):2930. DOI: https://doi.org/10.3390/nu12102930. PMID: 32987943.",
+          "url": "https://doi.org/10.3390/nu12102930"
+        },
+        {
+          "text": "Törrönen R, et al. Postprandial glucose, insulin and glucagon-like peptide 1 responses to sucrose ingested with berries in healthy subjects. Br J Nutr. 2012. PMID: 21929838. https://pubmed.ncbi.nlm.nih.gov/21929838/",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21929838/"
+        },
+        {
+          "text": "USDA FoodData Central. FoodData Central search: yogurt and fruit entries. https://fdc.nal.usda.gov/",
+          "url": "https://fdc.nal.usda.gov/"
+        }
+      ],
+      "image_path": "assets/2027-01-24.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/yogurt-fruit-bowl.md"
+    },
+    {
+      "date": "2027-01-25",
+      "weekday": "周一",
+      "lunar_hint": "腊月十八",
+      "jieqi": "大寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "亏凸月",
+      "moon_trend": "渐亏",
+      "moon_illum": 94,
+      "slug": "americano",
+      "title": "美式咖啡",
+      "volume": "饮品部",
+      "qi": "平(微温)",
+      "wei": "苦",
+      "meridian": "心",
+      "verdict": "一致",
+      "nature_flavor_meridian_text": "四气平（微温），五味苦，归经心（阳+，提神醒脑）。核心效应为咖啡因中枢兴奋，提神解困而无糖脂负担。",
+      "body_text": "美式咖啡由意式浓缩咖啡加冷热水稀释而成，口感清爽、热量几乎为零。稀释只改变浓度而不减少咖啡因总量，整杯咖啡因完全取决于所加浓缩的份数（shot 数）与豆种。",
+      "usage_note": "下单时留意大杯常含 2–3 份浓缩（咖啡因约 150–250 毫克），根据自身耐受与饮用时间控制份数。",
+      "references": [
+        {
+          "text": "Kuhn M, Lang S, Bezold F, Minceva M, Briesen H. “Time-resolved extraction of caffeine and trigonelline from finely-ground espresso coffee with varying particle sizes and tamping pressures.” Journal of Food Engineering. 2017;206:37–47. DOI: 10.1016/j.jfoodeng.2017.03.002.",
+          "url": "https://doi.org/10.1016/j.jfoodeng.2017.03.002"
+        }
+      ],
+      "image_path": "assets/2027-01-25.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/americano.md"
+    },
+    {
+      "date": "2027-01-26",
+      "weekday": "周二",
+      "lunar_hint": "腊月十九",
+      "jieqi": "大寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "亏凸月",
+      "moon_trend": "渐亏",
+      "moon_illum": 88,
+      "slug": "arugula",
+      "title": "芝麻菜",
+      "volume": "新果蔬部",
+      "qi": "平",
+      "wei": "微辛、微苦",
+      "meridian": "无显著归经",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气平，五味微辛、微苦，归经无显著归经（辛香沙拉叶菜）。微辛微苦能解肉类油腻，常作披萨、意面与沙拉的清爽配菜。",
+      "body_text": "芝麻菜带有独特微辛微苦的坚果芝麻香气，属富含天然无机硝酸盐的十字花科生食叶菜。一项 18 人急性交叉试验给予含 800 毫克硝酸盐的芝麻菜饮品后 5 小时内观察到短时收缩压下降，日常沙拉少量佐食则以开胃提香和补充叶菜营养为主。",
+      "usage_note": "清洗沥干后生食或起锅前拌入热菜借余温烫软，冷藏保鲜期短，宜尽快食完。",
+      "references": [
+        {
+          "text": "Jonvik KL, Nyakayiru J, Pinckaers PJM, Senden JMG, van Loon LJC, Verdijk LB. ‘Nitrate-Rich Vegetables Increase Plasma Nitrate and Nitrite Concentrations and Lower Blood Pressure in Healthy Adults.’ The Journal of Nutrition. 2016;146(5):986–993. DOI: https://doi.org/10.3945/jn.116.229807.",
+          "url": "https://doi.org/10.3945/jn.116.229807"
+        }
+      ],
+      "image_path": "assets/2027-01-26.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/arugula.md"
+    },
+    {
+      "date": "2027-01-27",
+      "weekday": "周三",
+      "lunar_hint": "入五九 · 腊月二十",
+      "jieqi": "大寒",
+      "festival": "",
+      "shujiu": "入五九",
+      "moon_phase": "亏凸月",
+      "moon_trend": "渐亏",
+      "moon_illum": 80,
+      "slug": "probiotic-beverage",
+      "title": "益生菌饮料",
+      "volume": "营养补充与机能食品部",
+      "qi": "平",
+      "wei": "甘、酸",
+      "meridian": "脾",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气平，五味甘、酸，归经脾（阳+，菌株特异性肠道调运）。在低糖且明确标注有效菌株与活菌数的前提下，可温和辅助肠道消化与菌群平衡。",
+      "body_text": "益生菌饮料指含有足量特定活菌且经人体研究证实有益的发酵饮品。ISAPP 发酵食品共识明确指出，并非所有发酵饮料都等同于益生菌食品，健康效应严格依赖具体菌株编号、活菌数量与目标人群；同时市面上大量常温或低温乳酸菌饮料添加糖含量极高，极易抵消其益处。",
+      "usage_note": "优先选冷链保存、配料表清晰标明具体菌株号、无糖或低糖的款式，开封后尽快饮完，避免空腹大量饮用高糖乳酸菌饮品。",
+      "references": [
+        {
+          "text": "Hill C, Guarner F, Reid G, et al. The International Scientific Association for Probiotics and Prebiotics consensus statement on the scope and appropriate use of the term probiotic. Nature Reviews Gastroenterology & Hepatology. 2014;11:506–514. DOI: https://doi.org/10.1038/nrgastro.2014.66.",
+          "url": "https://doi.org/10.1038/nrgastro.2014.66"
+        },
+        {
+          "text": "Marco ML, Sanders ME, Gänzle M, et al. The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on fermented foods. Nature Reviews Gastroenterology & Hepatology. 2021;18:196–208. DOI: https://doi.org/10.1038/s41575-020-00390-5.",
+          "url": "https://doi.org/10.1038/s41575-020-00390-5"
+        },
+        {
+          "text": "Savaiano DA, Hutkins RW. Yogurt, cultured fermented milk, and health: a systematic review. Nutrition Reviews. 2021;79(5):599–614. DOI: https://doi.org/10.1093/nutrit/nuaa013.",
+          "url": "https://doi.org/10.1093/nutrit/nuaa013"
+        },
+        {
+          "text": "National Health Commission of the PRC. Announcement No. 4 of 2022: Updated Lists of Microorganisms Permitted for Use in Food and Infant Foods. https://www.nhc.gov.cn/sps/c100087/202208/9e1dfdedbc0143879284dae3f9367478.shtml.",
+          "url": "https://www.nhc.gov.cn/sps/c100087/202208/9e1dfdedbc0143879284dae3f9367478.shtml"
+        }
+      ],
+      "image_path": "assets/2027-01-27.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/probiotic-beverage.md"
+    },
+    {
+      "date": "2027-01-28",
+      "weekday": "周四",
+      "lunar_hint": "腊月廿一",
+      "jieqi": "大寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "亏凸月",
+      "moon_trend": "渐亏",
+      "moon_illum": 71,
+      "slug": "greek-yogurt",
+      "title": "希腊酸奶",
+      "volume": "乳酪与发酵部",
+      "qi": "平",
+      "wei": "酸、甘",
+      "meridian": "脾",
+      "verdict": "一致",
+      "nature_flavor_meridian_text": "四气平，五味酸、甘，归经脾（阳+，高蛋白发酵补益）。浓缩发酵乳兼顾优质蛋白与益生发酵酸甘之性，饱腹耐饥且助运化。",
+      "body_text": "希腊酸奶经乳清过滤浓缩制成，质地浓稠，蛋白质密度通常为普通酸奶的 2 倍左右，而乳糖与碳水相对更低。一项 60 人随机交叉试验显示，单份 2% 脂原味希腊酸奶在餐后 3 小时的主观饱腹感优于牛奶与水，适合作为高蛋白加餐或控能早餐基底。",
+      "usage_note": "认准配料表无增稠剂和白砂糖的纯过滤原味款（而非仅靠明胶/淀粉增稠的“希腊风味酸奶”），按需选脱脂、2% 或全脂；牛乳蛋白过敏者回避。",
+      "references": [
+        {
+          "text": "Vien S, et al. “Role of single serving form of dairy on satiety and postprandial glycaemia in young and older healthy adults.” Applied Physiology, Nutrition, and Metabolism. 2019. DOI: https://doi.org/10.1139/apnm-2018-0887.",
+          "url": "https://doi.org/10.1139/apnm-2018-0887"
+        },
+        {
+          "text": "“A systematic review of the effect of yogurt consumption on chronic diseases risk markers in adults.” European Journal of Nutrition. 2017;56:1375–1392. DOI: https://doi.org/10.1007/s00394-016-1341-7.",
+          "url": "https://doi.org/10.1007/s00394-016-1341-7"
+        },
+        {
+          "text": "FDA. “Food Allergies.” https://www.fda.gov/food/food-labeling-nutrition/food-allergies.",
+          "url": "https://www.fda.gov/food/food-labeling-nutrition/food-allergies"
+        },
+        {
+          "text": "李时珍。《本草纲目》卷五十下，兽部“牛乳”及“酪”条。识典古籍本：https://www.shidianguji.com/zh/book/SK1491/chapter/1l94klazfbm7c.",
+          "url": "https://www.shidianguji.com/zh/book/SK1491/chapter/1l94klazfbm7c"
+        }
+      ],
+      "image_path": "assets/2027-01-28.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/greek-yogurt.md"
+    },
+    {
+      "date": "2027-01-29",
+      "weekday": "周五",
+      "lunar_hint": "腊月廿二",
+      "jieqi": "大寒",
+      "festival": "",
+      "shujiu": "",
+      "moon_phase": "下弦月",
+      "moon_trend": "渐亏",
+      "moon_illum": 61,
+      "slug": "dark-chocolate",
+      "title": "黑巧克力",
+      "volume": "甘食部",
+      "qi": "平",
+      "wei": "苦、微甘",
+      "meridian": "心",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气平，五味苦、微甘，归经心（阴-，轻度舒脉微调）。苦味与可可黄烷醇偏向心血管微调，但所含可可碱具轻度中枢兴奋作用，过晚食用易影响入睡。",
+      "body_text": "黑巧克力由可可固形物、可可脂与糖制成，核心活性成分为可可黄烷醇与少量可可碱。短期人体试验及系统综述显示，高黄烷醇可可或黑巧克力可使收缩压、血管内皮功能及部分血脂指标出现小幅改善；少数小样本试验亦观察到短期情绪与压力评分的轻度缓解。实际黄烷醇含量受可可比例与碱化工艺影响，并非标称高可可百分比就自动等同高黄烷醇。",
+      "usage_note": "优先选可可含量 70% 以上、未经过度碱化、添加糖较低的产品；每次以 10–20 克为宜，避免夜间食用。",
+      "references": [
+        {
+          "text": "Arisi TOP, et al. “Effects of Cocoa Consumption on Cardiometabolic Risk Markers: Meta-Analysis of Randomized Controlled Trials.” Nutrients. 2024;16(12):1919. doi:10.3390/nu16121919",
+          "url": "https://doi.org/10.3390/nu16121919"
+        },
+        {
+          "text": "Shin JH, et al. “Consumption of 85% cocoa dark chocolate improves mood in association with gut microbial changes in healthy adults: a randomized controlled trial.” The Journal of Nutritional Biochemistry. 2022;99:108854. doi:10.1016/j.jnutbio.2021.108854",
+          "url": "https://doi.org/10.1016/j.jnutbio.2021.108854"
+        }
+      ],
+      "image_path": "assets/2027-01-29.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/dark-chocolate.md"
+    },
+    {
+      "date": "2027-01-30",
+      "weekday": "周六",
+      "lunar_hint": "北方小年 · 腊月廿三",
+      "jieqi": "大寒",
+      "festival": "北方小年",
+      "shujiu": "",
+      "moon_phase": "下弦前后",
+      "moon_trend": "渐亏",
+      "moon_illum": 50,
+      "slug": "honey-roasted-nuts",
+      "title": "蜂蜜坚果",
+      "volume": "坚果种仁部",
+      "qi": "平",
+      "wei": "甘",
+      "meridian": "无显著归经",
+      "verdict": "部分修正",
+      "nature_flavor_meridian_text": "四气平，五味甘，归经无显著归经。糖衣化坚果零食，不宜当作无糖健康加餐高频食用。",
+      "body_text": "蜂蜜坚果外层裹以蜂蜜、白砂糖、糖浆与植物油烘烤，甜脆适口但游离糖与能量密度明显高于原味坚果，市售品中“蜂蜜”往往仅占甜味配料的一小部分。",
+      "usage_note": "查看配料表中的白砂糖、葡萄糖浆与每份总糖，控糖人群优先选原味烘焙坚果；树坚果过敏者回避。",
+      "references": [
+        {
+          "text": "“A randomized trial on the effects of flavorings on the health benefits of daily peanut consumption.” The American Journal of Clinical Nutrition. 2014;99(6):1201–1212. DOI: https://doi.org/10.3945/ajcn.113.069401.",
+          "url": "https://doi.org/10.3945/ajcn.113.069401"
+        }
+      ],
+      "image_path": "assets/2027-01-30.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/honey-roasted-nuts.md"
+    },
+    {
+      "date": "2027-01-31",
+      "weekday": "周日",
+      "lunar_hint": "南方小年 · 腊月廿四",
+      "jieqi": "大寒",
+      "festival": "南方小年",
+      "shujiu": "",
+      "moon_phase": "下弦前后",
+      "moon_trend": "渐亏",
+      "moon_illum": 40,
+      "slug": "miso",
+      "title": "味噌",
+      "volume": "乳酪与发酵部",
+      "qi": "平",
+      "wei": "咸、微甘",
+      "meridian": "脾",
+      "verdict": "重大纠偏",
+      "nature_flavor_meridian_text": "四气平，五味咸、微甘，归经脾（阴-，咸鲜开胃调味）。适合用于提鲜醒脾、替代部分精盐，但高盐属性决定了它不能靠多喝降压。",
+      "body_text": "味噌是大豆配米曲或麦曲加高比例食盐发酵熟成而成的调味酱。尽管一项 40 人 8 周小试验观察到特定味噌汤配方下夜间血压变化，但 527 名日本成人的横断面调查未发现味噌汤频次与血压相关；核心营养现实是它富含鲜味肽但钠含量极高（每汤匙常含 600–800 毫克钠）。",
+      "usage_note": "煮汤时关火后再融化味噌以保留风味与活性，控制每碗用酱量并减少同餐其他盐分；大豆过敏及严格限钠人群慎用。",
+      "references": [
+        {
+          "text": "Kondo H, Sakuyama Tomari H, Yamakawa S, Kitagawa M, Yamada M, Itou S, et al. “Long-term intake of miso soup decreases nighttime blood pressure in subjects with high-normal blood pressure or stage I hypertension.” Hypertension Research. 2019;42:1757–1767. DOI: https://doi.org/10.1038/s41440-019-0304-9.",
+          "url": "https://doi.org/10.1038/s41440-019-0304-9"
+        },
+        {
+          "text": "Ito K, Miyata K, Mohri M, Origuchi H, Yamamoto H. “The Effects of the Habitual Consumption of Miso Soup on the Blood Pressure and Heart Rate of Japanese Adults: A Cross-sectional Study of a Health Examination.” Internal Medicine. 2017;56(1):23–29. DOI: https://doi.org/10.2169/internalmedicine.56.7538.",
+          "url": "https://doi.org/10.2169/internalmedicine.56.7538"
+        },
+        {
+          "text": "Ministry of Education, Culture, Sports, Science and Technology, Japan. “Japanese Food Composition Database: Miso (soybean-koji miso).” https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17048_7&MODE=1.",
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17048_7&MODE=1"
+        }
+      ],
+      "image_path": "assets/2027-01-31.jpg",
+      "source_md": "https://github.com/goldengrape/home-materia-medica/blob/main/entries/miso.md"
+    }
+  ]
+}
