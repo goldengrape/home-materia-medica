@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.24、苦 0.09；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.06，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**甘、微苦**，归经**无显著归经**（方向/提示：无）。可可涂层复合零食，无成品试验，五脏≤0.06纯属底噪。
+
 可可涂层坚果是现代复合食品，本轮未检得该具体成品的传统本草原典对应；不把可可、巧克力或坚果单项资料拼接为复合产品药效。
 
 研究底稿：[research.md](../references/entries/cocoa-coated-nuts/research.md) · 冻结摘要：[summary.md](../references/entries/cocoa-coated-nuts/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/cocoa-coated-nuts/mapping.md)。

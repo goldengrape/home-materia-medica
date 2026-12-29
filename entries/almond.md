@@ -8,6 +8,8 @@ Huang 等随机试验为 D0（甜扁桃仁直接干预），但限定糖尿病�
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.98），该项 M：M-0。五味原生分数靠前的是甘 0.33、咸 0.08；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.10，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：方向偏差）：四气**平**，五味**甘**，归经**脾**（方向/提示：阴+(润养)）。甜扁桃仁（非苦杏仁），富含不饱和脂与维生素E，偏甘平濡润；Jev判脾0.10(阳+)偏温燥，不如阴+润养贴切。
+
 只把本条识别为 Prunus dulcis 甜扁桃仁。本草“杏仁”通常涉及杏/山杏等核仁，未确认其与现代巴旦木为同一物，不继承传统功效或归经。
 
 研究底稿：[research.md](../references/entries/almond/research.md) · 冻结摘要：[summary.md](../references/entries/almond/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/almond/mapping.md)。

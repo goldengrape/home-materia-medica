@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.97；Choice confidence 0.96），该项 M：M-0。五味原生分数靠前的是苦 0.20、辛 0.09；感官类推标为（苦 M-IV）。最高归经 Noul 为心 0.12，低于读者层展示线；完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：否定句反转）：四气**平**，五味**苦**，归经**无显著归经**（方向/提示：无）。脱因后咖啡因极微（0–13.9mg），摘要仅称相比含因咖啡“不那么影响睡眠”，Jev竟反向误判为心0.12(阳-，清心泻火)！
+
 咖啡共享母页的近现代资料不是本条现代配方的古籍直接分类。
 
 研究底稿：[research.md](../references/entries/decaf-coffee/research.md) · 冻结摘要：[summary.md](../references/entries/decaf-coffee/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/decaf-coffee/mapping.md)。

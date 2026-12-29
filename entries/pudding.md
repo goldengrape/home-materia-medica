@@ -8,6 +8,8 @@ Riceberry 试验为 D2（同名但成分/用途不同的谷物布丁），仅覆
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.41、酸 0.04；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.07，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：中焦负荷）。甜味凝冻布丁，五脏≤0.07属底噪，不应判脾阳+。
+
 现代杯装布丁是复合甜点类别；本轮没有把名称或单一原料等同为传统本草食品。
 
 研究底稿：[research.md](../references/entries/pudding/research.md) · 冻结摘要：[summary.md](../references/entries/pudding/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/pudding/mapping.md)。

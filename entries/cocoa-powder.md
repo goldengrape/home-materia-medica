@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是苦 0.28、甘 0.10；感官类推标为（苦 M-IV）。最高归经 Noul 为脾 0.06，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**苦**，归经**心**（方向/提示：阴-/微调）。天然无糖可可粉黄烷醇密度高于黑巧，本应与黑巧同归心脉代谢，Jev因摘要偏工艺对比仅给心0.06/脾0.06。
+
 可可粉是近现代加工原料；本轮未找到可将现售无糖粉末直接对应到某一传统药材条文的证据。
 
 研究底稿：[research.md](../references/entries/cocoa-powder/research.md) · 冻结摘要：[summary.md](../references/entries/cocoa-powder/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/cocoa-powder/mapping.md)。

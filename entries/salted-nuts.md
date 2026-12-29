@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.98；Choice confidence 0.97），该项 M：M-0。五味原生分数靠前的是咸 0.34、甘 0.12；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.08，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**咸、甘**，归经**无显著归经**（方向/提示：无）。盐焗调味坚果，高钠暴露为主，无成品RCT；不应判脾0.08(阴-)。
+
 盐焗是现代加工类别，本轮未发现可将其作为整体对应到传统本草条目的原始依据；不把原味坚果的传统记载转写为盐焗成品属性。
 
 研究底稿：[research.md](../references/entries/salted-nuts/research.md) · 冻结摘要：[summary.md](../references/entries/salted-nuts/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/salted-nuts/mapping.md)。

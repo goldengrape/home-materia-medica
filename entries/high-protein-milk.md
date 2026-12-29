@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.28、酸 0.06；感官类推标为（各味 M-0）。最高归经 Noul 为脾 0.19，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平**，五味**甘**，归经**脾**（方向/提示：阳+(补益)）。高蛋白强化牛乳，老年配合运动试验支持蛋白补益；Jev判脾0.19(阳+)合理。
+
 传统牛乳记载不涉及现代过滤、浓缩或加乳清蛋白的高蛋白商品；不把普通牛乳的古籍属性转移为强化饮料的专属结论。
 
 研究底稿：[research.md](../references/entries/high-protein-milk/research.md) · 冻结摘要：[summary.md](../references/entries/high-protein-milk/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/high-protein-milk/mapping.md)。

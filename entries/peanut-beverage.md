@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.27、辛 0.08；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.15，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：无）。稀释过滤花生饮，无人体健康结局试验；Jev受原料“花生”先验影响判脾0.15(阳+)。
+
 花生传统记载针对原料或传统制法，不能直接对应含水、过滤和配料各异的现代花生乳。
 
 研究底稿：[research.md](../references/entries/peanut-beverage/research.md) · 冻结摘要：[summary.md](../references/entries/peanut-beverage/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/peanut-beverage/mapping.md)。

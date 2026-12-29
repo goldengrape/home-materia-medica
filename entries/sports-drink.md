@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.50、酸 0.29；感官类推标为（咸 M-IV、甘 M-IV）。最高归经 Noul 为脾 0.11，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：方向偏差）：四气**平**，五味**甘、微酸咸**，归经**脾**（方向/提示：阴+(补液)）。运动中补水、碳水与电解质（E-B），核心是补液生津（脾/肾阴+，限运动场景）；Jev判脾阳+、肾阴-不够准确。
+
 本条是现代加工饮料，不能将共享食品资料写成古籍对具体商品的专门分类。
 
 研究底稿：[research.md](../references/entries/sports-drink/research.md) · 冻结摘要：[summary.md](../references/entries/sports-drink/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/sports-drink/mapping.md)。

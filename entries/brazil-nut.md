@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.16、咸 0.07；感官类推标为（甘 M-IV）。最高归经 Noul 为肾 0.09，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：平补）。突出特点是极高硒含量（注意过量风险），无肾经临床证据；Jev判肾0.09(阴+)依据不足。
+
 本轮未找到可核验的传统本草食材与 Bertholletia excelsa 这一现代商品身份可靠对应；不把传统松子或其他坚果条目移植到巴西坚果。
 
 研究底稿：[research.md](../references/entries/brazil-nut/research.md) · 冻结摘要：[summary.md](../references/entries/brazil-nut/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/brazil-nut/mapping.md)。

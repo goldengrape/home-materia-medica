@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.19、辛 0.05；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.12，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：无）。多原料混合饮料，配方高度异质且无直接结局证据；不应强归脾阳+。
+
 本条是多原料现代复合饮料；不同配比不存在可直接对应的单一古籍对象。
 
 研究底稿：[research.md](../references/entries/mixed-plant-protein-beverage/research.md) · 冻结摘要：[summary.md](../references/entries/mixed-plant-protein-beverage/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/mixed-plant-protein-beverage/mapping.md)。

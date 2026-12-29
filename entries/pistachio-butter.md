@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是甘 0.20、咸 0.07；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.10，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：平补）。研磨抹酱配方不定且无成品临床证据，不应判脾0.10(阳+)。
+
 本轮未核实到传统本草对现代开心果研磨抹酱的直接记载。即使整粒开心果有现代食品研究，也不能据此补写该加工品的古籍药性。
 
 研究底稿：[research.md](../references/entries/pistachio-butter/research.md) · 冻结摘要：[summary.md](../references/entries/pistachio-butter/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/pistachio-butter/mapping.md)。

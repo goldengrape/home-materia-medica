@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.97；Choice confidence 0.97），该项 M：M-0。五味原生分数靠前的是酸 0.30、甘 0.27；感官类推标为（酸 M-IV）。最高归经 Noul 为脾 0.14，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平**，五味**酸、甘**，归经**脾**（方向/提示：阳+(补益)）。浓缩过滤高蛋白酸奶，厚重饱腹且助运；Jev判脾0.14(阳+)合理。
+
 《本草纲目》有“酪”等传统乳制品记录，但古代制法、动物乳源和发酵/浓缩过程未必等同现代希腊酸奶。本轮不把古代“酪”的记载直接映射为希腊酸奶的药性。
 
 研究底稿：[research.md](../references/entries/greek-yogurt/research.md) · 冻结摘要：[summary.md](../references/entries/greek-yogurt/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/greek-yogurt/mapping.md)。

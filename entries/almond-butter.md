@@ -8,6 +8,8 @@ Spiller 等 38 人、4 周饮食试验含 D0 烘烤杏仁酱组，剂量 100 g/�
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.98），该项 M：M-0。五味原生分数靠前的是甘 0.25、咸 0.10；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.12，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平**，五味**甘**，归经**脾**（方向/提示：阴+(润补)）。巴旦木研磨酱，富含油脂与蛋白，甘平濡润；Jev判脾0.12(阴+)合理。
+
 现代商品多由巴旦木（Prunus dulcis）研磨；传统“杏仁”名称可能指杏属种仁或不同药材来源，未确认同物前不继承其传统性味与功效。
 
 研究底稿：[research.md](../references/entries/almond-butter/research.md) · 冻结摘要：[summary.md](../references/entries/almond-butter/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/almond-butter/mapping.md)。

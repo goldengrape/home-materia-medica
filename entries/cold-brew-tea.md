@@ -8,6 +8,8 @@ Song 等的实验比较了冷泡茶工艺、微生物指标与储存，并非消
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.95；Choice confidence 0.94），该项 M：M-0。五味原生分数相对靠前的是苦 0.20、甘 0.10；具感官依据的项目只作 M-IV 类推（苦 M-IV）。最高归经 Noul 为肺 0.08，低于项目读者层展示线；所有方向 Choice 和概率保留在 mapping.md 与原始 JSON，五脏归经及方向 M-0。这些模型分数不是现实世界概率，也不能由高分推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平(偏凉)**，五味**苦**，归经**心**（方向/提示：阳-(轻度)）。低温浸泡茶液多酚相近、咖啡因低于热泡，无人体结局试验；五脏≤0.08偏弱，清利提神略偏心/肺，不必强判肺0.08。
+
 茶叶母页只作传统历史背景，不能自动决定现代浸泡/复合制品的属性。
 
 研究底稿：[research.md](../references/entries/cold-brew-tea/research.md) · 冻结摘要：[summary.md](../references/entries/cold-brew-tea/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/cold-brew-tea/mapping.md)。

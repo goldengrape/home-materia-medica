@@ -6,6 +6,8 @@
 
 **本草按。** 近现代资料可见咖啡提神的描述，与短时警觉观察有一定功能对应；Jev 这次选平、苦味分数较高，却没有达到展示线的归经候选。苦味最多作感官类比，不把咖啡的警觉作用指定到某一脏腑。长期疾病较低风险主要来自咖啡总体的队列关联，不证明这杯手冲咖啡能预防疾病。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平(微温)**，五味**苦**，归经**心**（方向/提示：阳+）。含咖啡因黑咖啡，直接人体证据支持短时提神警觉及心悸/睡眠影响；Jev判心0.34(阳+)与事实高度一致。
+
 粉水比、豆种与杯量会影响实际咖啡因摄入。对睡眠或心悸敏感的人，饮用时辰和总量比“手冲”这个名字更重要。
 
 子条研究底稿：[research.md](../references/entries/paper-filtered-coffee/research.md) · 共享咖啡研究母页：[coffee-base](../references/shared/coffee-base/research.md) · 分类与 M 记录：[mapping.md](../references/entries/paper-filtered-coffee/mapping.md)。

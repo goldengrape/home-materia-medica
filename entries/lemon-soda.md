@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.86；Choice confidence 0.82），该项 M：M-0。五味原生分数靠前的是酸 0.45、甘 0.30；感官类推标为（酸 M-IV、甘 M-IV）。最高归经 Noul 为脾 0.06，低于读者层展示线；完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**酸、甘**，归经**无显著归经**（方向/提示：无）。柠檬风味碳酸饮料，无临床试验；五脏≤0.06属纯底噪。
+
 本条是现代加工饮料，不能将共享软饮资料写成古籍对具体商品的专门分类。
 
 研究底稿：[research.md](../references/entries/lemon-soda/research.md) · 冻结摘要：[summary.md](../references/entries/lemon-soda/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/lemon-soda/mapping.md)。

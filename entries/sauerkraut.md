@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.90；Choice confidence 0.89），该项 M：M-0。五味原生分数靠前的是酸 0.41、咸 0.26；感官类推标为（酸 M-IV、咸 M-IV）。最高归经 Noul 为脾 0.14，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平**，五味**酸、咸**，归经**脾**（方向/提示：阴-(消食)）。87人交叉试验研究鲜发酵与巴氏德式酸菜，酸咸发酵蔬菜开胃消食；Jev判脾0.14(阴-)合理。
+
 德国酸菜是特定食材和乳酸发酵工艺形成的饮食制品；不从一般卷心菜传统记载推出该制品的性味或功效。
 
 研究底稿：[research.md](../references/entries/sauerkraut/research.md) · 冻结摘要：[summary.md](../references/entries/sauerkraut/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/sauerkraut/mapping.md)。

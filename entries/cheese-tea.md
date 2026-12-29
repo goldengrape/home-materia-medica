@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.52；Choice confidence 0.40），该项 M：M-0。五味原生分数相对靠前的是苦 0.51、甘 0.37；有感官依据的味只作 M-IV 类推（苦 M-IV、甘 M-IV、咸 M-IV）。最高归经 Noul 为肺 0.17，仍低于项目读者层展示线；所有方向 Choice 和概率保留在 mapping.md 与原始 JSON，五脏归经及方向 M-0。这些模型分数不是真实世界概率，也不能由高分推成临床效应。 传统茶母本的记载只作历史来源；复合配方与现代加工的边界见研究底稿。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：关键词误吸）：四气**平**，五味**甘、咸苦**，归经**无显著归经**（方向/提示：中焦负荷）。含芝士奶油泡沫与盐糖的茶饮，仅有一项小鼠实验；Jev竟给肺0.17(阳-)为饮品部最高肺分，典型茶词误吸。
+
 研究底稿：[research.md](../references/entries/cheese-tea/research.md) · 冻结摘要：[summary.md](../references/entries/cheese-tea/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/cheese-tea/mapping.md)。
 
 **参考文献**

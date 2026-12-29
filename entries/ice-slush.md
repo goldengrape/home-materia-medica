@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.83；Choice confidence 0.79），该项 M：M-0。五味原生分数靠前的是甘 0.16、酸 0.04；感官类推标为（甘 M-IV）。最高归经 Noul 为心 0.13，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：关键词误吸）：四气**平(冷食)**，五味**甘**，归经**无显著归经**（方向/提示：无）。最典型误判之一：摘要提及甘油(E422)安全警示与冰晶，Jev竟判心0.13(阳-，清心泻火)居全甘食部第一！
+
 冰沙是现代饮品类别；此处安全证据讨论的是具体含甘油半冻结饮品，不依据寒冷感受推导传统四气。
 
 研究底稿：[research.md](../references/entries/ice-slush/research.md) · 冻结摘要：[summary.md](../references/entries/ice-slush/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/ice-slush/mapping.md)。

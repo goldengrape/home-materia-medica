@@ -8,6 +8,8 @@ A2奶与常规奶的部分胃肠症状比较：600人多中心交叉试验及小
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.98；Choice confidence 0.97），该项 M：M-0。五味原生分数靠前的是甘 0.34、酸 0.07；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.29，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：方向错乱）：四气**平**，五味**甘**，归经**脾**（方向/提示：阴+(温和)）。仅因β-酪蛋白变体使部分自述不耐受者胃肠不适较轻，仍为牛乳平补；Jev将“减少腹胀腹泻”误判为脾0.29(阴-，化湿燥湿)！
+
 传统牛乳文献不区分A1与A2 β-酪蛋白，也不讨论现代品种筛选；不可把通用牛乳记载改写为A2牛奶的专属传统属性。
 
 研究底稿：[research.md](../references/entries/a2-milk/research.md) · 冻结摘要：[summary.md](../references/entries/a2-milk/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/a2-milk/mapping.md)。

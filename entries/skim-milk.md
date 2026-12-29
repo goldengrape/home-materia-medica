@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.95；Choice confidence 0.94），该项 M：M-0。五味原生分数靠前的是甘 0.44、咸 0.07；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.16，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平**，五味**甘**，归经**脾**（方向/提示：阴+(平补)）。脱脂牛乳，保留乳蛋白与乳糖；Jev判平、脾0.16(阴+)合理。
+
 古代牛乳记载未区分脱脂与全脂；不将历史牛乳描述视作脱脂加工的专属属性。
 
 研究底稿：[research.md](../references/entries/skim-milk/research.md) · 冻结摘要：[summary.md](../references/entries/skim-milk/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/skim-milk/mapping.md)。

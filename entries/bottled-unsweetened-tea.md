@@ -8,6 +8,8 @@ Kaku 等 2024 年的实验室筛查把 10 名参与者的稀释唾液接种到�
 
 **本草按。** Jev v0.4 的四气 Choice 为**寒**（原生倾向分数 0.59；Choice confidence 0.49），该项 M：M-IV。五味原生分数相对靠前的是苦 0.65、辛 0.08；有感官依据的味只作 M-IV 类推（苦 M-IV）。最高归经 Noul 为肺 0.14，仍低于项目读者层展示线；所有方向 Choice 和概率保留在 mapping.md 与原始 JSON，五脏归经及方向 M-0。这些模型分数不是真实世界概率，也不能由高分推成临床效应。 传统茶母本的记载只作历史来源；复合配方与现代加工的边界见研究底稿。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：四气/关键词异常）：四气**平(偏凉)**，五味**苦**，归经**心**（方向/提示：阳-(轻度)）。预包装无糖茶涵盖绿/红/乌龙多种茶类；Jev将其单独判为全库唯一“寒(0.59)”且归肺0.14(阳-)，与同类冷泡茶(平)严重自相矛盾。
+
 研究底稿：[research.md](../references/entries/bottled-unsweetened-tea/research.md) · 冻结摘要：[summary.md](../references/entries/bottled-unsweetened-tea/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/bottled-unsweetened-tea/mapping.md)。
 
 **参考文献**

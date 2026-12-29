@@ -8,6 +8,8 @@ GB 28050 是 D0（标签声称规则，不是健康效应）；Argiana 等急性
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.15、酸 0.04；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.05，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：无）。法定标签类别，无具体功效证据；五脏≤0.05纯属底噪。
+
 低糖甜点是现代标签/配方类别；本轮不以“甜而不腻”或代糖原料推导传统四气、五味或归经。
 
 研究底稿：[research.md](../references/entries/low-sugar-dessert/research.md) · 冻结摘要：[summary.md](../references/entries/low-sugar-dessert/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/low-sugar-dessert/mapping.md)。

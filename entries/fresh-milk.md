@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**凉**（原生倾向分数 0.73；Choice confidence 0.65），该项 M：M-0。五味原生分数靠前的是甘 0.94、酸 0.05；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.44，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：一致）：四气**平(微凉)**，五味**甘**，归经**脾**（方向/提示：阴+(滋润)）。全脂巴氏牛乳，古籍《本草纲目》记甘微寒，现代提供优质蛋白与乳脂；Jev判凉0.73、脾0.44(阴+)方向合理（分数因古籍偏高）。
+
 《本草纲目》卷五十下“牛乳”条记“气味甘，微寒，无毒”，并转引《别录》等旧说。此为历史本草记录，不是现代临床试验证据；古籍没有区分今日的巴氏杀菌、超高温处理及脂肪等级。
 
 研究底稿：[research.md](../references/entries/fresh-milk/research.md) · 冻结摘要：[summary.md](../references/entries/fresh-milk/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/fresh-milk/mapping.md)。

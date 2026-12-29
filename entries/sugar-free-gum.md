@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.31、酸 0.05；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.11，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：关键词误吸）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：局部生津）。有明确降变形链球菌与促唾液证据，但作用完全限于口腔局部；Jev将其判为脾0.11(阴-，化湿消积)属定位错位。
+
 现代口香糖属加工食品。古代咀嚼树脂、植物胶或中药树脂不能因咀嚼形式相似而成为本条传统性味/功效依据。
 
 研究底稿：[research.md](../references/entries/sugar-free-gum/research.md) · 冻结摘要：[summary.md](../references/entries/sugar-free-gum/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/sugar-free-gum/mapping.md)。

@@ -8,6 +8,8 @@ Jones 等为 D0（夏威夷果直接摄入）随机交叉试验，限 35 名腹�
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.14、辛 0.06；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.07，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：低噪强行归经）：四气**平**，五味**甘**，归经**无显著归经**（方向/提示：平补）。高单不饱和脂肪坚果，无传统对应，五脏≤0.07，归平补日常坚果即可。
+
 本轮未找到可核验的传统本草条目与现代澳洲坚果属食品直接对应；不从其他坚果继承性味、归经或功效。
 
 研究底稿：[research.md](../references/entries/macadamia/research.md) · 冻结摘要：[summary.md](../references/entries/macadamia/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/macadamia/mapping.md)。

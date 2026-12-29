@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.98），该项 M：M-0。五味原生分数靠前的是甘 0.36、酸 0.07；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.31，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：方向错乱）：四气**平**，五味**甘**，归经**脾**（方向/提示：阴+(温和)）。乳糖酶水解仅消除乳糖不耐受刺激，本身仍属甘平牛乳濡养；Jev同样将其误判为脾0.31(阴-，化湿消积)！
+
 古代牛乳资料不讨论乳糖酶水解或现代无乳糖标示；传统牛乳记载不能作为乳糖不耐受治疗证据。
 
 研究底稿：[research.md](../references/entries/lactose-free-milk/research.md) · 冻结摘要：[summary.md](../references/entries/lactose-free-milk/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/lactose-free-milk/mapping.md)。

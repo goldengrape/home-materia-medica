@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.99；Choice confidence 0.99），该项 M：M-0。五味原生分数靠前的是咸 0.35、甘 0.11；感官类推标为（咸 M-IV）。最高归经 Noul 为肾 0.10，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：关键词误吸）：四气**平**，五味**咸**，归经**无显著归经**（方向/提示：高钠负荷）。高钠与磷酸盐乳化再制奶酪，无健康获益；Jev把高钠/磷酸盐安全警示误判为肾0.10(阴-，利水渗湿)！
+
 再制奶酪是现代加工食品；不以古籍对乳、酪的描述为其现代配方或健康效应依据。
 
 研究底稿：[research.md](../references/entries/processed-cheese/research.md) · 冻结摘要：[summary.md](../references/entries/processed-cheese/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/processed-cheese/mapping.md)。

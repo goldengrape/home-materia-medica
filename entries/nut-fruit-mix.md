@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 1.00；Choice confidence 1.00），该项 M：M-0。五味原生分数靠前的是甘 0.25、酸 0.07；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.09，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：默认归脾）：四气**平**，五味**甘、微酸**，归经**无显著归经**（方向/提示：平补）。坚果+果干复合零食，高糖高能，不应判脾0.09(阳+)。
+
 本轮未找到与现代坚果果干混合产品一一对应的传统本草条目；单味坚果或果实记载不自动转移到现代复合零食。
 
 研究底稿：[research.md](../references/entries/nut-fruit-mix/research.md) · 冻结摘要：[summary.md](../references/entries/nut-fruit-mix/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/nut-fruit-mix/mapping.md)。

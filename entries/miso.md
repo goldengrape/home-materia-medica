@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.98；Choice confidence 0.97），该项 M：M-0。五味原生分数靠前的是咸 0.58、甘 0.13；感官类推标为（咸 M-IV）。最高归经 Noul 为脾 0.12，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：关键词误吸）：四气**平**，五味**咸、微甘**，归经**脾**（方向/提示：阴-(开胃)）。高盐发酵大豆调味酱，Jev因摘要含“高血压人群试验”误吸出心0.10(阳-，清心降火)与肾0.09(阴-)；本质是咸味开胃调味（需控钠）。
+
 味噌为日本发酵调味品，本轮未建立其与传统中医古籍酱类条目的直接等同；不将酱、豉等记载转写成味噌结论。
 
 研究底稿：[research.md](../references/entries/miso/research.md) · 冻结摘要：[summary.md](../references/entries/miso/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/miso/mapping.md)。

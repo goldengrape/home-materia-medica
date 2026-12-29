@@ -8,6 +8,8 @@ Tey 等为 D0（榛子摄入）系统综述，随机研究的 LDL 合并结果�
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.98；Choice confidence 0.97），该项 M：M-0。五味原生分数靠前的是甘 0.75、咸 0.07；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.35，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：部分修正；失真类型：古籍双标）：四气**平**，五味**甘**，归经**脾**（方向/提示：阳+(平补)）。因摘要引《本草纲目》“甘平益气力”，Jev分数骤增至脾0.35(阳+)、肾0.16(阳+)；脾平补合理，但补肾无依据。
+
 《本草纲目》卷三十“榛”条称仁甘平无毒，并转述益气力等传统说法；这里仅作为原典记载。尚未证实其所指与现代 Corylus avellana 完全相同，因此正文不将传统功效移作现代榛子结论。
 
 研究底稿：[research.md](../references/entries/hazelnut/research.md) · 冻结摘要：[summary.md](../references/entries/hazelnut/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/hazelnut/mapping.md)。

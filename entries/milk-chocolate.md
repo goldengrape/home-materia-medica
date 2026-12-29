@@ -8,6 +8,8 @@
 
 **本草按。** Jev v0.4 的四气 Choice 为**平**（原生倾向分数 0.97；Choice confidence 0.95），该项 M：M-0。五味原生分数靠前的是甘 0.62、苦 0.13；感官类推标为（甘 M-IV）。最高归经 Noul 为脾 0.10，完整方向结果见 Mapping 与 raw JSON。模型分数不是现实世界概率，也不能推成临床效应。
 
+**人工复评按。** 人工复评（v1，判定：重大纠偏；失真类型：方向错乱）：四气**平**，五味**甘、微苦**，归经**无显著归经**（方向/提示：中焦负荷）。高糖高脂+稀释可可，临床证据薄弱；Jev竟给心0.10(阳+)与黑巧(心阳-)方向完全相反，且判脾阴+过誉。
+
 现代牛奶巧克力是糖、乳成分与可可原料的复合食品，不等同于古籍中的乳食或可可饮品。
 
 研究底稿：[research.md](../references/entries/milk-chocolate/research.md) · 冻结摘要：[summary.md](../references/entries/milk-chocolate/summary.md) · Jev 与 M 记录：[mapping.md](../references/entries/milk-chocolate/mapping.md)。
