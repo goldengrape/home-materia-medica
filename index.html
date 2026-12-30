@@ -17,8 +17,8 @@
  --ink-muted: #7a6b5c;
  --rule: rgba(96, 72, 48, 0.18);
  --accent-brown: #6f4e37;
- --ff-serif: "Noto Serif SC", "Songti SC", "STSong", "PingFang SC", Georgia, serif;
- --ff-sans: "Google Sans Flex", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+ --ff-serif: "Noto Serif SC", "Noto Serif CJK SC", "Songti SC", "STSong", "PingFang SC", Georgia, serif;
+ --ff-sans: "Google Sans Flex", "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html, body { max-width: 100%; overflow-x: clip; }
@@ -218,6 +218,38 @@ nav.day-nav a {
 }
 nav.day-nav a:hover { background: rgba(96, 72, 48, 0.08); }
 nav.day-nav .disabled { opacity: 0.35; pointer-events: none; padding: 4px 8px; }
+.save-card-wrap {
+ width: 100%;
+ display: flex;
+ justify-content: center;
+ padding-top: 2px;
+}
+.save-card-link {
+ font-size: 12.5px;
+ line-height: 18px;
+ color: var(--ink-muted);
+ text-decoration: none;
+ padding: 4px 12px;
+ border-radius: 999px;
+ border: 1px solid var(--rule);
+ background: rgba(251, 248, 242, 0.72);
+ letter-spacing: 0.04em;
+ transition: background 0.15s ease, color 0.15s ease;
+}
+.save-card-link:hover {
+ background: rgba(96, 72, 48, 0.08);
+ color: var(--ink-soft);
+}
+body.export-mode main.sheet-wrap {
+ width: 432px;
+ max-width: 432px;
+ min-height: 0;
+ padding: 20px 16px;
+}
+body.export-mode nav.day-nav,
+body.export-mode .save-card-wrap {
+ display: none;
+}
 </style>
 </head>
 <body>
@@ -258,6 +290,9 @@ nav.day-nav .disabled { opacity: 0.35; pointer-events: none; padding: 4px 8px; }
     <span class="tnum" id="nav-date"></span>
     <a id="next-link" href="#">下一日 →</a>
   </nav>
+  <div class="save-card-wrap">
+    <a id="save-card-link" class="save-card-link" href="./cards/2027-01-01.png" download="2027-01-01.png">保存本日图片</a>
+  </div>
 </main>
 
 <script>
@@ -315,8 +350,10 @@ nav.day-nav .disabled { opacity: 0.35; pointer-events: none; padding: 4px 8px; }
     }
     var triedPng = false;
     var img = document.createElement('img');
-    img.src = item.image_path;
     img.alt = item.title + '彩铅插图';
+    img.onload = function () {
+      document.body.setAttribute('data-img-loaded', 'true');
+    };
     img.onerror = function () {
       if (!triedPng && item.image_path.endsWith('.jpg')) {
         triedPng = true;
@@ -324,8 +361,10 @@ nav.day-nav .disabled { opacity: 0.35; pointer-events: none; padding: 4px 8px; }
       } else {
         img.remove();
         showEmblem();
+        document.body.setAttribute('data-img-loaded', 'fallback');
       }
     };
+    img.src = item.image_path;
     stage.appendChild(img);
 
     document.getElementById('entry-title').textContent = item.title;
@@ -375,6 +414,17 @@ nav.day-nav .disabled { opacity: 0.35; pointer-events: none; padding: 4px 8px; }
       next.removeAttribute('href');
       next.className = 'disabled';
     }
+
+    var saveLink = document.getElementById('save-card-link');
+    if (saveLink) {
+      saveLink.href = './cards/' + item.date + '.png';
+      saveLink.setAttribute('download', item.date + '.png');
+    }
+    document.body.setAttribute('data-day-ready', item.date);
+  }
+
+  if (new URLSearchParams(window.location.search).get('export') === '1') {
+    document.body.classList.add('export-mode');
   }
 
   fetch('./data/2027-01.json')
@@ -383,6 +433,9 @@ nav.day-nav .disabled { opacity: 0.35; pointer-events: none; padding: 4px 8px; }
       var days = data.days || [];
       if (!days.length) return;
       var params = new URLSearchParams(window.location.search);
+      if (params.get('export') === '1') {
+        document.body.classList.add('export-mode');
+      }
       var req = params.get('date') || localDateISO();
       var idx = days.findIndex(function (d) { return d.date === req; });
       if (idx === -1) idx = 0;
